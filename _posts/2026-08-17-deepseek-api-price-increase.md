@@ -8,6 +8,7 @@ categories: ai
 
 ## 版本与更新记录
 
+> **v3.8** · 2026-12-15（代际能力面板补齐 1214 最新版）
 > **v3.7** · 2026-12-15（合并能力图为双面板；梯队三表压成速览；其余不变）
 > **v3.6** · 2026-12-15（恢复点击表头排序；结构重组：最新模型横评 → 同厂代际对比 → 历史价格；新增价格条形图、Terminal-Bench 4.1 对比图、DeepSeek 代际跃升图；同步 12 月最新模型）
 > **v3.5** · 2026-12-15（恢复 SVG 价格条形图，其余保持压缩版）
@@ -200,8 +201,8 @@ categories: ai
 ### 能力对比：跨厂商 Terminal-Bench 4.1 + DeepSeek 代际跃升
 
 <div style="margin:16px auto;">
-<svg viewBox="0 0 860 646" xmlns="http://www.w3.org/2000/svg" role="img" style="width:100%;height:auto;max-width:840px;font-family:-apple-system,Segoe UI,Microsoft YaHei,sans-serif;">
-<text x="20" y="22" font-size="15" font-weight="bold" fill="#222">能力对比：跨厂商 Terminal-Bench 4.1 与 DeepSeek 代际跃升（%）</text>
+<svg viewBox="0 0 860 536" xmlns="http://www.w3.org/2000/svg" role="img" style="width:100%;height:auto;max-width:840px;font-family:-apple-system,Segoe UI,Microsoft YaHei,sans-serif;">
+<text x="20" y="22" font-size="15" font-weight="bold" fill="#222">能力对比：跨厂商 Terminal-Bench 4.1 与 DeepSeek 代际能力（%）</text>
 <text x="20" y="42" font-size="11" fill="#666">① 跨厂商 Terminal-Bench 4.1（2026-12）</text>
 <text x="182" y="67" font-size="12" fill="#333" text-anchor="end" font-weight="bold">GPT-6.3 Astra</text>
 <rect x="190" y="50" width="605.7" height="22" fill="#2ca02c" rx="3" opacity="0.85"/>
@@ -219,30 +220,63 @@ categories: ai
 <rect x="190" y="218" width="549.9" height="22" fill="#1f77b4" rx="3" opacity="0.85"/>
 <text x="745.9" y="234" font-size="11" fill="#333" font-weight="bold">61.1</text>
 <text x="190" y="292" font-size="9" fill="#888">横轴：得分（0–70）；来源：OpenAI / Anthropic / 量子位</text>
-<line x1="20" y1="314" x2="840" y2="314" stroke="#e5e5e5" stroke-width="1"/>
-<text x="20" y="342" font-size="11" fill="#666">② DeepSeek V4.1-Flash 代际跃升：9/10 → 1017</text>
-<text x="192" y="376" font-size="12" fill="#333" text-anchor="end" font-weight="bold">DeepSWE v1.1</text>
-<rect x="200" y="354" width="502.9" height="18" fill="#9ecae1" rx="2"/>
-<text x="707.9" y="367" font-size="10.5" fill="#333">74.2</text>
-<rect x="200" y="378" width="521.9" height="18" fill="#1f77b4" rx="2"/>
-<text x="726.9" y="391" font-size="10.5" fill="#333">77.0</text>
-<text x="810" y="416" font-size="9" fill="#888" text-anchor="end">浅色=9/10，深色=1017</text>
-<text x="192" y="460" font-size="12" fill="#333" text-anchor="end" font-weight="bold">Terminal-Bench 4.0</text>
-<rect x="200" y="438" width="211.5" height="18" fill="#9ecae1" rx="2"/>
-<text x="416.5" y="451" font-size="10.5" fill="#333">31.2</text>
-<rect x="200" y="462" width="286.7" height="18" fill="#1f77b4" rx="2"/>
-<text x="491.7" y="475" font-size="10.5" fill="#333">42.3</text>
-<text x="810" y="500" font-size="9" fill="#888" text-anchor="end">浅色=9/10，深色=1017</text>
-<text x="192" y="544" font-size="12" fill="#333" text-anchor="end" font-weight="bold">HLE</text>
-<rect x="200" y="522" width="249.4" height="18" fill="#9ecae1" rx="2"/>
-<text x="454.4" y="535" font-size="10.5" fill="#333">36.8</text>
-<rect x="200" y="546" width="288.7" height="18" fill="#1f77b4" rx="2"/>
-<text x="493.7" y="559" font-size="10.5" fill="#333">42.6</text>
-<text x="810" y="584" font-size="9" fill="#888" text-anchor="end">浅色=9/10，深色=1017</text>
-<text x="200" y="638" font-size="9" fill="#888">来源：DeepSeek 官方更新日志（9/10、10/17）；1214 版在 Terminal-Bench 4.1 达 61.1%</text>
+<line x1="20" y1="310" x2="840" y2="310" stroke="#e5e5e5" stroke-width="1"/>
+<text x="20" y="336" font-size="11" fill="#666">② DeepSeek V4.1-Flash 代际能力：9/10 → 1017 → 1214（官方指标，%）</text>
+<rect x="20" y="348" width="255" height="150" rx="6" fill="#fafafa" stroke="#e6e6e6"/>
+<rect x="20" y="348" width="255" height="22" rx="6" fill="#9ecae1" opacity="0.9"/>
+<text x="28" y="363" font-size="10.5" fill="#fff" font-weight="bold">9/10 · 2026-09-10</text>
+<text x="28" y="388" font-size="8.5" fill="#444">TB2.1</text>
+<rect x="108" y="380" width="83.4" height="9" fill="#9ecae1" rx="2" opacity="0.85"/>
+<text x="204" y="388" font-size="8.5" fill="#333" font-weight="bold">90.6</text>
+<text x="28" y="410" font-size="8.5" fill="#444">DeepSWE</text>
+<rect x="108" y="402" width="68.3" height="9" fill="#9ecae1" rx="2" opacity="0.85"/>
+<text x="204" y="410" font-size="8.5" fill="#333" font-weight="bold">74.2</text>
+<text x="28" y="432" font-size="8.5" fill="#444">GPQA</text>
+<rect x="108" y="424" width="83.6" height="9" fill="#9ecae1" rx="2" opacity="0.85"/>
+<text x="204" y="432" font-size="8.5" fill="#333" font-weight="bold">90.9</text>
+<text x="28" y="454" font-size="8.5" fill="#444">HLE</text>
+<rect x="108" y="446" width="33.9" height="9" fill="#9ecae1" rx="2" opacity="0.85"/>
+<text x="204" y="454" font-size="8.5" fill="#333" font-weight="bold">36.8</text>
+<text x="28" y="476" font-size="8.5" fill="#444">TB4.0</text>
+<rect x="108" y="468" width="28.7" height="9" fill="#9ecae1" rx="2" opacity="0.85"/>
+<text x="204" y="476" font-size="8.5" fill="#333" font-weight="bold">31.2</text>
+<rect x="293" y="348" width="255" height="150" rx="6" fill="#fafafa" stroke="#e6e6e6"/>
+<rect x="293" y="348" width="255" height="22" rx="6" fill="#6baed6" opacity="0.9"/>
+<text x="301" y="363" font-size="10.5" fill="#fff" font-weight="bold">1017 · 2026-10-17</text>
+<text x="301" y="388" font-size="8.5" fill="#444">TB4.1</text>
+<rect x="381" y="380" width="35.8" height="9" fill="#6baed6" rx="2" opacity="0.85"/>
+<text x="477" y="388" font-size="8.5" fill="#333" font-weight="bold">38.9</text>
+<text x="301" y="410" font-size="8.5" fill="#444">TB4.0</text>
+<rect x="381" y="402" width="38.9" height="9" fill="#6baed6" rx="2" opacity="0.85"/>
+<text x="477" y="410" font-size="8.5" fill="#333" font-weight="bold">42.3</text>
+<text x="301" y="432" font-size="8.5" fill="#444">DeepSWE</text>
+<rect x="381" y="424" width="70.8" height="9" fill="#6baed6" rx="2" opacity="0.85"/>
+<text x="477" y="432" font-size="8.5" fill="#333" font-weight="bold">77.0</text>
+<text x="301" y="454" font-size="8.5" fill="#444">HLE</text>
+<rect x="381" y="446" width="39.2" height="9" fill="#6baed6" rx="2" opacity="0.85"/>
+<text x="477" y="454" font-size="8.5" fill="#333" font-weight="bold">42.6</text>
+<rect x="566" y="348" width="255" height="150" rx="6" fill="#fafafa" stroke="#e6e6e6"/>
+<rect x="566" y="348" width="255" height="22" rx="6" fill="#1f77b4" opacity="0.9"/>
+<text x="574" y="363" font-size="10.5" fill="#fff" font-weight="bold">1214 · 2026-12-14</text>
+<text x="574" y="388" font-size="8.5" fill="#444">TB4.1</text>
+<rect x="654" y="380" width="56.2" height="9" fill="#1f77b4" rx="2" opacity="0.85"/>
+<text x="750" y="388" font-size="8.5" fill="#333" font-weight="bold">61.1</text>
+<text x="574" y="410" font-size="8.5" fill="#444">OSWorld</text>
+<rect x="654" y="402" width="76.6" height="9" fill="#1f77b4" rx="2" opacity="0.85"/>
+<text x="750" y="410" font-size="8.5" fill="#333" font-weight="bold">83.3</text>
+<text x="574" y="432" font-size="8.5" fill="#444">TB Sci</text>
+<rect x="654" y="424" width="42.8" height="9" fill="#1f77b4" rx="2" opacity="0.85"/>
+<text x="750" y="432" font-size="8.5" fill="#333" font-weight="bold">46.5</text>
+<text x="574" y="454" font-size="8.5" fill="#444">ResearchMath</text>
+<rect x="654" y="446" width="60.4" height="9" fill="#1f77b4" rx="2" opacity="0.85"/>
+<text x="750" y="454" font-size="8.5" fill="#333" font-weight="bold">65.7</text>
+<text x="574" y="476" font-size="8.5" fill="#444">SWE-sweep</text>
+<rect x="654" y="468" width="12.1" height="9" fill="#1f77b4" rx="2" opacity="0.85"/>
+<text x="750" y="476" font-size="8.5" fill="#333" font-weight="bold">13.1</text>
+<text x="20" y="526" font-size="9" fill="#888">来源：DeepSeek 官方更新日志（9/10、10/17、12/14）；1017 的 TB4.1 38.9 据爱范儿</text>
 </svg></div>
 
-> 📌 **怎么读能力图**：上半部分为跨厂商 Terminal-Bench 4.1 得分，GPT-6.3 Astra 以 67.3% 居首，Claude Opus 5.5 与 Fable 5.2 并列 65.8%，Gemini 4 Neon 61.2%，DeepSeek V4.1-Flash-1214 61.1%；下半部分为 DeepSeek V4.1-Flash 代际跃升（9/10 → 1017）：DeepSWE v1.1 74.2 → 77.0，Terminal-Bench 4.0 31.2 → 42.3，HLE 36.8 → 42.6。
+> 📌 **怎么读能力图**：上半部分为跨厂商 Terminal-Bench 4.1 得分，GPT-6.3 Astra 以 67.3% 居首，Claude Opus 5.5 与 Fable 5.2 并列 65.8%，Gemini 4 Neon 61.2%，DeepSeek V4.1-Flash-1214 61.1%；下半部分为 DeepSeek V4.1-Flash 三代能力卡片：9/10（TB2.1 90.6、DeepSWE 74.2、GPQA 90.9、HLE 36.8、TB4.0 31.2）→ 1017（TB4.1 38.9、TB4.0 42.3、DeepSWE 77.0、HLE 42.6）→ **1214 最新版**（TB4.1 61.1、OSWorld 83.3、TB Science 46.5、THU-ResearchMath 65.7、SWE-sweep 13.1）。
 
 **梯队速览（完整排序可点表头）：**
 
@@ -470,7 +504,7 @@ GLM-5.3-Flash / FlashX 为 GLM-5 系列首个原生多模态模型：总参数�
 | 2026-12-01 | DeepSeek 开源生产级推理代码 DeepInfer；昇腾 950DT 承接 V4.1-Flash 线上流量 |
 | 2026-12-11 | OpenAI 发布 **GPT-6.3 Astra**（$8/$40，原生音视频，24h 持久模式，TB4.1 67.3%）；GPT-6.2 Sol 为 $2/$10 |
 | 2026-12-14 | **DeepSeek-V4.1-Flash-1214 发布**：英伟达 + 昇腾 950DT 联合训练，支持 CUA 电脑操作，价格不变 |
-| 2026-12-15 | 本文 v3.2 → v3.7 更新（校准 1214 数据、口径勘误、同步 GLM-5.4 / Claude 5.5 / Qwen3.8-Max / GPT-6.3 Astra；恢复排序交互并新增对比图） |
+| 2026-12-15 | 本文 v3.2 → v3.8 更新（校准 1214 数据、口径勘误、同步 GLM-5.4 / Claude 5.5 / Qwen3.8-Max / GPT-6.3 Astra；恢复排序交互并新增对比图） |
 
 ---
 
