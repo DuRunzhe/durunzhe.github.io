@@ -8,7 +8,8 @@ categories: ai
 
 ## 版本与更新记录
 
-> **v3.4** · 2026-12-15（全篇压缩：删重复表述与图表，数据、结论不变）
+> **v3.5** · 2026-12-15（恢复 SVG 价格条形图，其余保持压缩版）
+> **v3.4** · 2026-12-15（全篇压缩：删重复表述，数据、结论不变）
 > **v3.3** · 2026-12-15（口径勘误：峰谷含法定节假日、Pro ② 月成本、第三方美元价、图表读法）
 > **v3.2** · 2026-12-15（对照官方更新日志校准 1214 数据，补 10/17、11/13 节点）
 > **v3.1** · 2026-12-15（V4.1-Flash-1214 发布：昇腾 950DT 联合训练 + CUA；同价）
@@ -67,6 +68,94 @@ categories: ai
 | GLM-5.3-Flash | AA 综合智能 57 / DeepSWE v1.1 63.4 / AutomationBench 48.8 | 智谱官方 + Artificial Analysis |
 | Claude Opus 4.8 | AA 综合智能 ≈57（与 GLM-5.3-Flash 同分水平） | Artificial Analysis |
 | Claude Fable 5 | 顶级难题档（V4-Pro 报道口径 ≈97%） | 媒体报道 |
+
+<div style="margin:16px auto;">
+<svg viewBox="0 0 800 490" xmlns="http://www.w3.org/2000/svg" role="img" style="width:100%;height:auto;max-width:760px;font-family:-apple-system,Segoe UI,Microsoft YaHei,sans-serif;">
+<text x="160" y="20" font-size="15" font-weight="bold" fill="#222">元 / 百万 tokens（对数刻度）</text>
+<line x1="160.0" y1="38" x2="160.0" y2="460" stroke="#ddd" stroke-width="1"/>
+<text x="160.0" y="34" font-size="9" fill="#999" text-anchor="middle">0.5</text>
+<line x1="216.5" y1="38" x2="216.5" y2="460" stroke="#ddd" stroke-width="1"/>
+<text x="216.5" y="34" font-size="9" fill="#999" text-anchor="middle">1</text>
+<line x1="306.2" y1="38" x2="306.2" y2="460" stroke="#ddd" stroke-width="1"/>
+<text x="306.2" y="34" font-size="9" fill="#999" text-anchor="middle">3</text>
+<line x1="404.4" y1="38" x2="404.4" y2="460" stroke="#ddd" stroke-width="1"/>
+<text x="404.4" y="34" font-size="9" fill="#999" text-anchor="middle">10</text>
+<line x1="494.0" y1="38" x2="494.0" y2="460" stroke="#ddd" stroke-width="1"/>
+<text x="494.0" y="34" font-size="9" fill="#999" text-anchor="middle">30</text>
+<line x1="592.2" y1="38" x2="592.2" y2="460" stroke="#ddd" stroke-width="1"/>
+<text x="592.2" y="34" font-size="9" fill="#999" text-anchor="middle">100</text>
+<line x1="681.8" y1="38" x2="681.8" y2="460" stroke="#ddd" stroke-width="1"/>
+<text x="681.8" y="34" font-size="9" fill="#999" text-anchor="middle">300</text>
+<line x1="780.0" y1="38" x2="780.0" y2="460" stroke="#ddd" stroke-width="1"/>
+<text x="780.0" y="34" font-size="9" fill="#999" text-anchor="middle">1000</text>
+<text x="142" y="66" font-size="12.5" fill="#333" text-anchor="end" font-weight="bold">GLM-5.3 Flash</text>
+<rect x="160.0" y="48" width="158.7" height="14" fill="#9467bd" rx="2" opacity="0.9"/>
+<text x="324.7" y="59" font-size="10.5" fill="#333">3.5</text>
+<text x="160.0" y="41" font-size="8.5" fill="#999">输出</text>
+<rect x="160.0" y="68" width="60.5" height="10" fill="#9467bd" rx="2" opacity="0.35"/>
+<text x="226.5" y="76" font-size="9.5" fill="#666">1.05</text>
+<text x="160.0" y="62" font-size="8.5" fill="#aaa">输入(未命中)</text>
+<text x="142" y="118" font-size="12.5" fill="#333" text-anchor="end" font-weight="bold">DeepSeek V4 Flash</text>
+<rect x="160.0" y="100" width="226.5" height="14" fill="#1f77b4" rx="2" opacity="0.9"/>
+<rect x="160.0" y="100" width="169.5" height="14" fill="#1f77b4" rx="2" opacity="0.45"/>
+<text x="392.0" y="111" font-size="10.5" fill="#333">4~8</text>
+<text x="160.0" y="93" font-size="8.5" fill="#999">输出</text>
+<rect x="160.0" y="120" width="113.0" height="10" fill="#1f77b4" rx="2" opacity="0.35"/>
+<text x="279.0" y="128" font-size="9.5" fill="#666">1~2</text>
+<text x="160.0" y="114" font-size="8.5" fill="#aaa">输入(未命中)</text>
+<text x="142" y="170" font-size="12.5" fill="#333" text-anchor="end" font-weight="bold">DeepSeek V4 Pro</text>
+<rect x="160.0" y="152" width="325.4" height="14" fill="#1f77b4" rx="2" opacity="0.9"/>
+<rect x="160.0" y="152" width="268.8" height="14" fill="#1f77b4" rx="2" opacity="0.45"/>
+<text x="491.4" y="163" font-size="10.5" fill="#333">13.5~27</text>
+<text x="160.0" y="145" font-size="8.5" fill="#999">输出</text>
+<rect x="160.0" y="172" width="235.8" height="10" fill="#1f77b4" rx="2" opacity="0.35"/>
+<text x="401.8" y="180" font-size="9.5" fill="#666">4.5~9</text>
+<text x="160.0" y="166" font-size="8.5" fill="#aaa">输入(未命中)</text>
+<text x="142" y="222" font-size="12.5" fill="#333" text-anchor="end" font-weight="bold">GPT-5.6 Luna</text>
+<rect x="160.0" y="204" width="230.1" height="14" fill="#2ca02c" rx="2" opacity="0.9"/>
+<text x="396.1" y="215" font-size="10.5" fill="#333">8.4</text>
+<text x="160.0" y="197" font-size="8.5" fill="#999">输出</text>
+<rect x="160.0" y="224" width="84.0" height="10" fill="#2ca02c" rx="2" opacity="0.35"/>
+<text x="250.0" y="232" font-size="9.5" fill="#666">1.4</text>
+<text x="160.0" y="218" font-size="8.5" fill="#aaa">输入(未命中)</text>
+<text x="142" y="274" font-size="12.5" fill="#333" text-anchor="end" font-weight="bold">Qwen3.8 Max</text>
+<rect x="160.0" y="256" width="348.8" height="14" fill="#ff7f0e" rx="2" opacity="0.9"/>
+<text x="514.8" y="267" font-size="10.5" fill="#333">36</text>
+<text x="160.0" y="249" font-size="8.5" fill="#999">输出</text>
+<rect x="160.0" y="276" width="259.2" height="10" fill="#ff7f0e" rx="2" opacity="0.35"/>
+<text x="425.2" y="284" font-size="9.5" fill="#666">12</text>
+<text x="160.0" y="270" font-size="8.5" fill="#aaa">输入(未命中)</text>
+<text x="142" y="326" font-size="12.5" fill="#333" text-anchor="end" font-weight="bold">Claude Sonnet 5</text>
+<rect x="160.0" y="308" width="403.1" height="14" fill="#d62728" rx="2" opacity="0.9"/>
+<text x="569.1" y="319" font-size="10.5" fill="#333">70</text>
+<text x="160.0" y="301" font-size="8.5" fill="#999">输出</text>
+<rect x="160.0" y="328" width="271.8" height="10" fill="#d62728" rx="2" opacity="0.35"/>
+<text x="437.8" y="336" font-size="9.5" fill="#666">14</text>
+<text x="160.0" y="322" font-size="8.5" fill="#aaa">输入(未命中)</text>
+<text x="142" y="378" font-size="12.5" fill="#333" text-anchor="end" font-weight="bold">GPT-5.6 Terra</text>
+<rect x="160.0" y="360" width="418.0" height="14" fill="#2ca02c" rx="2" opacity="0.9"/>
+<text x="584.0" y="371" font-size="10.5" fill="#333">84</text>
+<text x="160.0" y="353" font-size="8.5" fill="#999">输出</text>
+<rect x="160.0" y="380" width="271.8" height="10" fill="#2ca02c" rx="2" opacity="0.35"/>
+<text x="437.8" y="388" font-size="9.5" fill="#666">14</text>
+<text x="160.0" y="374" font-size="8.5" fill="#aaa">输入(未命中)</text>
+<text x="142" y="430" font-size="12.5" fill="#333" text-anchor="end" font-weight="bold">Claude Fable 5</text>
+<rect x="160.0" y="412" width="534.4" height="14" fill="#d62728" rx="2" opacity="0.9"/>
+<text x="700.4" y="423" font-size="10.5" fill="#333">350</text>
+<text x="160.0" y="405" font-size="8.5" fill="#999">输出</text>
+<rect x="160.0" y="432" width="403.1" height="10" fill="#d62728" rx="2" opacity="0.35"/>
+<text x="569.1" y="440" font-size="9.5" fill="#666">70</text>
+<text x="160.0" y="426" font-size="8.5" fill="#aaa">输入(未命中)</text>
+<rect x="160.0" y="463" width="14" height="8" fill="#1f77b4" rx="1" opacity="0.9"/>
+<text x="178.0" y="470" font-size="9.5" fill="#555">输出价（深色条=空闲，浅色叠层=高峰）</text>
+<rect x="350.0" y="463" width="14" height="8" fill="#1f77b4" rx="1" opacity="0.35"/>
+<text x="368.0" y="470" font-size="9.5" fill="#555">输入价（缓存未命中）</text>
+<rect x="540.0" y="463" width="14" height="8" fill="#9467bd" rx="1" opacity="0.9"/>
+<text x="558.0" y="470" font-size="9.5" fill="#555">GLM-5.3 Flash（无峰谷）</text>
+</svg>
+</div>
+
+> 📌 **怎么读这张图**：模型自上而下按输出价从低到高排列，横轴是元/百万 tokens（对数刻度 0.5–1000）。每个模型两条横柱：上方深色=输出、下方浅色=输入（缓存未命中）；DeepSeek 的条为「空闲~高峰」区间（深色段=空闲，浅色延伸=高峰），紫色条 GLM-5.3-Flash 为单一定价。一眼可见：**GLM-5.3-Flash 与 DeepSeek 输出价最低，Claude Fable 5 最高（相差约 100 倍）**。
 
 **横向三点**：
 
@@ -208,7 +297,7 @@ categories: ai
 | 2026-11-13 | 开放「全家桶应用 API」：联网搜索、文件输入、阅读链接、语音与安全能力；Search / Fetch / OCR / ASR / TTS 可独立调用 |
 | 2026-12-01 | DeepSeek 开源生产级推理代码 DeepInfer；昇腾 950DT 承接 V4.1-Flash 线上流量 |
 | **2026-12-14** | **DeepSeek-V4.1-Flash-1214 发布**：英伟达 + 昇腾 950DT 联合训练，支持 CUA 电脑操作，价格不变 |
-| 2026-12-15 | 本文 v3.2 → v3.3 → v3.4 更新（校准 1214 数据、口径勘误、全篇压缩） |
+| 2026-12-15 | 本文 v3.2 → v3.5 更新（校准 1214 数据、口径勘误、全篇压缩并保留图表） |
 
 ---
 
