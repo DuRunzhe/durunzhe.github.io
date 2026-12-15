@@ -8,6 +8,7 @@ categories: ai
 
 ## 版本与更新记录
 
+> **v3.9** · 2026-12-15（同步 Qwen4-Max / Qwen3.8-Flash；补齐 OpenAI Astra 旗舰代际）
 > **v3.8** · 2026-12-15（代际能力面板补齐 1214 最新版）
 > **v3.7** · 2026-12-15（合并能力图为双面板；梯队三表压成速览；其余不变）
 > **v3.6** · 2026-12-15（恢复点击表头排序；结构重组：最新模型横评 → 同厂代际对比 → 历史价格；新增价格条形图、Terminal-Bench 4.1 对比图、DeepSeek 代际跃升图；同步 12 月最新模型）
@@ -19,7 +20,7 @@ categories: ai
 > **v3.0** · 2026-09-15（结构重组：横评 → 价格史 → 购买 → 建议 → 选型 → 时间线）
 > **v2.2** · 2026-09-15（V4.1-Flash 换代；峰谷确认工作日）· **v2.1**（09-09 Flash 降价）· **v2.0**（08-27 GLM-5.3-Flash 入局）· **初版** 2026-08-17
 
-2026-08-13 DeepSeek 官宣调价（8/17 生效）；9/10 Flash 降价并换代 V4.1-Flash；10/17 迭代 1017 版；11/13 开放全家桶应用 API；12/14 发布 1214 版（英伟达 GPU + 昇腾 950DT 联合训练、支持电脑操作），价格不变。截至 2026-12-15：OpenAI 于 12/11 发布 GPT-6.3 Astra，智谱上线 GLM-5.4，Anthropic 更新至 Opus 5.5 / Sonnet 5.5 / Fable 5.2，阿里 Qwen3.8-Max 为当前旗舰。本文汇总跨厂商最新横评、同厂代际对比、历次价格、购买入口与选型建议。
+2026-08-13 DeepSeek 官宣调价（8/17 生效）；9/10 Flash 降价并换代 V4.1-Flash；10/17 迭代 1017 版；11/13 开放全家桶应用 API；12/14 发布 1214 版（英伟达 GPU + 昇腾 950DT 联合训练、支持电脑操作），价格不变。截至 2026-12-15：OpenAI 于 12/11 发布 GPT-6.3 Astra，智谱上线 GLM-5.4，Anthropic 更新至 Opus 5.5 / Sonnet 5.5 / Fable 5.2，阿里 Qwen4-Max 为当前旗舰（Qwen3.8-Flash 为最新 Flash）。本文汇总跨厂商最新横评、同厂代际对比、历次价格、购买入口与选型建议。
 
 ---
 
@@ -57,7 +58,8 @@ categories: ai
 <tr><td><b>DeepSeek V4-Pro-0813</b></td><td>DeepSeek</td><td data-v="0.15">0.15 / 0.30</td><td data-v="4.5">4.5 / 9.0</td><td data-v="13.5">13.5 / 27.0</td><td data-v="1000000">1M</td><td>旗舰推理档；无视觉；500 并发</td></tr>
 <tr><td><b>GLM-5.4</b></td><td>智谱</td><td data-v="2">2</td><td data-v="8">8</td><td data-v="28">28</td><td data-v="1000000">1M</td><td>Loop Transformer；新增视觉；泛 Coding</td></tr>
 <tr><td><b>GPT-6.1 Terra</b></td><td>OpenAI</td><td data-v="0.35">≈0.35</td><td data-v="7">≈7</td><td data-v="35">≈35</td><td data-v="1050000">1.05M</td><td>视觉推理 / 电脑操作</td></tr>
-<tr><td><b>Qwen3.8-Max</b></td><td>阿里云</td><td data-v="1.5">1.5</td><td data-v="12">12</td><td data-v="36">36</td><td data-v="1000000">1M</td><td>2.4T MoE；原生视觉；长程任务</td></tr>
+<tr><td><b>Qwen3.8-Flash</b></td><td>阿里云</td><td data-v="0.1">0.1</td><td data-v="0.8">0.8</td><td data-v="2.7">2.7</td><td data-v="1000000">1M</td><td>最新多模态 Flash；高并发低成本</td></tr>
+<tr><td><b>Qwen4-Max</b></td><td>阿里云</td><td data-v="0.5">0.5</td><td data-v="10">10</td><td data-v="30">30</td><td data-v="1000000">1M</td><td>新一代旗舰多模态；文本/图像/视频理解；深度思考</td></tr>
 <tr><td><b>GPT-6.2 Sol</b></td><td>OpenAI</td><td data-v="0.70">≈0.70</td><td data-v="14">≈14</td><td data-v="70">≈70</td><td data-v="1050000">1.05M</td><td>平衡智能与成本</td></tr>
 <tr><td><b>Claude Sonnet 5.5</b></td><td>Anthropic</td><td data-v="0.70">≈0.70</td><td data-v="14">≈14</td><td data-v="70">≈70</td><td data-v="1000000">1M</td><td>比 Sonnet 5 快 30%、典型任务省至多 30%</td></tr>
 <tr><td><b>Claude Opus 5.5</b></td><td>Anthropic</td><td data-v="1.4">≈1.4</td><td data-v="28">≈28</td><td data-v="140">≈140</td><td data-v="1000000">1M</td><td>旗舰 agentic coding</td></tr>
@@ -102,101 +104,106 @@ categories: ai
 </script>
 
 <div style="margin:16px auto;">
-<svg viewBox="0 0 880 726" xmlns="http://www.w3.org/2000/svg" role="img" style="width:100%;height:auto;max-width:860px;font-family:-apple-system,Segoe UI,Microsoft YaHei,sans-serif;">
+<svg viewBox="0 0 880 770" xmlns="http://www.w3.org/2000/svg" role="img" style="width:100%;height:auto;max-width:860px;font-family:-apple-system,Segoe UI,Microsoft YaHei,sans-serif;">
 <text x="160" y="20" font-size="15" font-weight="bold" fill="#222">最新模型价格对比：元 / 百万 tokens（对数刻度，2026-12-15）</text>
-<line x1="160.0" y1="38" x2="160.0" y2="668" stroke="#ddd" stroke-width="1"/>
+<line x1="160.0" y1="38" x2="160.0" y2="712" stroke="#ddd" stroke-width="1"/>
 <text x="160.0" y="34" font-size="9" fill="#999" text-anchor="middle">0.5</text>
-<line x1="230.5" y1="38" x2="230.5" y2="668" stroke="#ddd" stroke-width="1"/>
+<line x1="230.5" y1="38" x2="230.5" y2="712" stroke="#ddd" stroke-width="1"/>
 <text x="230.5" y="34" font-size="9" fill="#999" text-anchor="middle">1</text>
-<line x1="342.3" y1="38" x2="342.3" y2="668" stroke="#ddd" stroke-width="1"/>
+<line x1="342.3" y1="38" x2="342.3" y2="712" stroke="#ddd" stroke-width="1"/>
 <text x="342.3" y="34" font-size="9" fill="#999" text-anchor="middle">3</text>
-<line x1="464.7" y1="38" x2="464.7" y2="668" stroke="#ddd" stroke-width="1"/>
+<line x1="464.7" y1="38" x2="464.7" y2="712" stroke="#ddd" stroke-width="1"/>
 <text x="464.7" y="34" font-size="9" fill="#999" text-anchor="middle">10</text>
-<line x1="576.5" y1="38" x2="576.5" y2="668" stroke="#ddd" stroke-width="1"/>
+<line x1="576.5" y1="38" x2="576.5" y2="712" stroke="#ddd" stroke-width="1"/>
 <text x="576.5" y="34" font-size="9" fill="#999" text-anchor="middle">30</text>
-<line x1="699.0" y1="38" x2="699.0" y2="668" stroke="#ddd" stroke-width="1"/>
+<line x1="699.0" y1="38" x2="699.0" y2="712" stroke="#ddd" stroke-width="1"/>
 <text x="699.0" y="34" font-size="9" fill="#999" text-anchor="middle">100</text>
-<line x1="810.7" y1="38" x2="810.7" y2="668" stroke="#ddd" stroke-width="1"/>
+<line x1="810.7" y1="38" x2="810.7" y2="712" stroke="#ddd" stroke-width="1"/>
 <text x="810.7" y="34" font-size="9" fill="#999" text-anchor="middle">300</text>
-<text x="150" y="56" font-size="12" fill="#333" text-anchor="end" font-weight="bold">GLM-5.3-Flash</text>
-<rect x="160" y="48" width="175.3" height="14" fill="#9467bd" rx="2" opacity="0.9"/>
-<text x="339.3" y="59" font-size="10.5" fill="#333">2.8</text>
-<rect x="160" y="67" width="47.8" height="10" fill="#9467bd" rx="2" opacity="0.35"/>
+<text x="150" y="56" font-size="12" fill="#333" text-anchor="end" font-weight="bold">Qwen3.8-Flash</text>
+<rect x="160" y="48" width="171.6" height="14" fill="#ff7f0e" rx="2" opacity="0.9"/>
+<text x="335.6" y="59" font-size="10.5" fill="#333">2.7</text>
+<rect x="160" y="67" width="47.8" height="10" fill="#ff7f0e" rx="2" opacity="0.35"/>
 <text x="211.8" y="75" font-size="9.5" fill="#666">0.8</text>
-<text x="150" y="100" font-size="12" fill="#333" text-anchor="end" font-weight="bold">GPT-6 Luna</text>
-<rect x="160" y="92" width="198.0" height="14" fill="#2ca02c" rx="2" opacity="0.9"/>
-<text x="362.0" y="103" font-size="10.5" fill="#333">≈3.5</text>
-<rect x="160" y="111" width="34.2" height="10" fill="#2ca02c" rx="2" opacity="0.35"/>
-<text x="198.2" y="119" font-size="9.5" fill="#666">≈0.7</text>
-<text x="150" y="144" font-size="12" fill="#333" text-anchor="end" font-weight="bold">Claude Haiku 5.5</text>
-<rect x="160" y="136" width="198.0" height="14" fill="#d62728" rx="2" opacity="0.9"/>
+<text x="150" y="100" font-size="12" fill="#333" text-anchor="end" font-weight="bold">GLM-5.3-Flash</text>
+<rect x="160" y="92" width="175.3" height="14" fill="#9467bd" rx="2" opacity="0.9"/>
+<text x="339.3" y="103" font-size="10.5" fill="#333">2.8</text>
+<rect x="160" y="111" width="47.8" height="10" fill="#9467bd" rx="2" opacity="0.35"/>
+<text x="211.8" y="119" font-size="9.5" fill="#666">0.8</text>
+<text x="150" y="144" font-size="12" fill="#333" text-anchor="end" font-weight="bold">GPT-6 Luna</text>
+<rect x="160" y="136" width="198.0" height="14" fill="#2ca02c" rx="2" opacity="0.9"/>
 <text x="362.0" y="147" font-size="10.5" fill="#333">≈3.5</text>
-<rect x="160" y="155" width="34.2" height="10" fill="#d62728" rx="2" opacity="0.35"/>
+<rect x="160" y="155" width="34.2" height="10" fill="#2ca02c" rx="2" opacity="0.35"/>
 <text x="198.2" y="163" font-size="9.5" fill="#666">≈0.7</text>
-<text x="150" y="188" font-size="12" fill="#333" text-anchor="end" font-weight="bold">DeepSeek V4.1-Flash</text>
-<rect x="160" y="180" width="282.0" height="14" fill="#1f77b4" rx="2" opacity="0.45"/>
-<rect x="160" y="180" width="211.5" height="14" fill="#1f77b4" rx="2" opacity="0.9"/>
-<text x="446.0" y="191" font-size="10.5" fill="#333">4~8</text>
-<rect x="160" y="199" width="141.0" height="10" fill="#1f77b4" rx="2" opacity="0.2"/>
-<rect x="160" y="199" width="70.5" height="10" fill="#1f77b4" rx="2" opacity="0.45"/>
-<text x="305.0" y="207" font-size="9.5" fill="#666">1.0~2.0</text>
-<text x="150" y="232" font-size="12" fill="#333" text-anchor="end" font-weight="bold">GLM-5.3-FlashX</text>
-<rect x="160" y="224" width="268.5" height="14" fill="#9467bd" rx="2" opacity="0.9"/>
-<text x="432.5" y="235" font-size="10.5" fill="#333">7</text>
-<rect x="160" y="243" width="141.0" height="10" fill="#9467bd" rx="2" opacity="0.35"/>
-<text x="305.0" y="251" font-size="9.5" fill="#666">2.0</text>
-<text x="150" y="276" font-size="12" fill="#333" text-anchor="end" font-weight="bold">DeepSeek V4-Pro</text>
-<rect x="160" y="268" width="405.8" height="14" fill="#1f77b4" rx="2" opacity="0.45"/>
-<rect x="160" y="268" width="335.3" height="14" fill="#1f77b4" rx="2" opacity="0.9"/>
-<text x="569.8" y="279" font-size="10.5" fill="#333">13.5~27</text>
-<rect x="160" y="287" width="294.0" height="10" fill="#1f77b4" rx="2" opacity="0.2"/>
-<rect x="160" y="287" width="223.5" height="10" fill="#1f77b4" rx="2" opacity="0.45"/>
-<text x="458.0" y="295" font-size="9.5" fill="#666">4.5~9.0</text>
-<text x="150" y="320" font-size="12" fill="#333" text-anchor="end" font-weight="bold">GLM-5.4</text>
-<rect x="160" y="312" width="409.5" height="14" fill="#9467bd" rx="2" opacity="0.9"/>
-<text x="573.5" y="323" font-size="10.5" fill="#333">28</text>
-<rect x="160" y="331" width="282.0" height="10" fill="#9467bd" rx="2" opacity="0.35"/>
-<text x="446.0" y="339" font-size="9.5" fill="#666">8.0</text>
-<text x="150" y="364" font-size="12" fill="#333" text-anchor="end" font-weight="bold">GPT-6.1 Terra</text>
-<rect x="160" y="356" width="432.2" height="14" fill="#2ca02c" rx="2" opacity="0.9"/>
-<text x="596.2" y="367" font-size="10.5" fill="#333">≈35</text>
-<rect x="160" y="375" width="268.5" height="10" fill="#2ca02c" rx="2" opacity="0.35"/>
-<text x="432.5" y="383" font-size="9.5" fill="#666">≈7.0</text>
-<text x="150" y="408" font-size="12" fill="#333" text-anchor="end" font-weight="bold">Qwen3.8-Max</text>
-<rect x="160" y="400" width="435.0" height="14" fill="#ff7f0e" rx="2" opacity="0.9"/>
-<text x="599.0" y="411" font-size="10.5" fill="#333">36</text>
-<rect x="160" y="419" width="323.3" height="10" fill="#ff7f0e" rx="2" opacity="0.35"/>
-<text x="487.3" y="427" font-size="9.5" fill="#666">12.0</text>
-<text x="150" y="452" font-size="12" fill="#333" text-anchor="end" font-weight="bold">GPT-6.2 Sol</text>
-<rect x="160" y="444" width="502.7" height="14" fill="#2ca02c" rx="2" opacity="0.9"/>
-<text x="666.7" y="455" font-size="10.5" fill="#333">≈70</text>
-<rect x="160" y="463" width="339.0" height="10" fill="#2ca02c" rx="2" opacity="0.35"/>
-<text x="503.0" y="471" font-size="9.5" fill="#666">≈14.0</text>
-<text x="150" y="496" font-size="12" fill="#333" text-anchor="end" font-weight="bold">Claude Sonnet 5.5</text>
-<rect x="160" y="488" width="502.7" height="14" fill="#d62728" rx="2" opacity="0.9"/>
+<text x="150" y="188" font-size="12" fill="#333" text-anchor="end" font-weight="bold">Claude Haiku 5.5</text>
+<rect x="160" y="180" width="198.0" height="14" fill="#d62728" rx="2" opacity="0.9"/>
+<text x="362.0" y="191" font-size="10.5" fill="#333">≈3.5</text>
+<rect x="160" y="199" width="34.2" height="10" fill="#d62728" rx="2" opacity="0.35"/>
+<text x="198.2" y="207" font-size="9.5" fill="#666">≈0.7</text>
+<text x="150" y="232" font-size="12" fill="#333" text-anchor="end" font-weight="bold">DeepSeek V4.1-Flash</text>
+<rect x="160" y="224" width="282.0" height="14" fill="#1f77b4" rx="2" opacity="0.45"/>
+<rect x="160" y="224" width="211.5" height="14" fill="#1f77b4" rx="2" opacity="0.9"/>
+<text x="446.0" y="235" font-size="10.5" fill="#333">4~8</text>
+<rect x="160" y="243" width="141.0" height="10" fill="#1f77b4" rx="2" opacity="0.2"/>
+<rect x="160" y="243" width="70.5" height="10" fill="#1f77b4" rx="2" opacity="0.45"/>
+<text x="305.0" y="251" font-size="9.5" fill="#666">1.0~2.0</text>
+<text x="150" y="276" font-size="12" fill="#333" text-anchor="end" font-weight="bold">GLM-5.3-FlashX</text>
+<rect x="160" y="268" width="268.5" height="14" fill="#9467bd" rx="2" opacity="0.9"/>
+<text x="432.5" y="279" font-size="10.5" fill="#333">7</text>
+<rect x="160" y="287" width="141.0" height="10" fill="#9467bd" rx="2" opacity="0.35"/>
+<text x="305.0" y="295" font-size="9.5" fill="#666">2.0</text>
+<text x="150" y="320" font-size="12" fill="#333" text-anchor="end" font-weight="bold">DeepSeek V4-Pro</text>
+<rect x="160" y="312" width="405.8" height="14" fill="#1f77b4" rx="2" opacity="0.45"/>
+<rect x="160" y="312" width="335.3" height="14" fill="#1f77b4" rx="2" opacity="0.9"/>
+<text x="569.8" y="323" font-size="10.5" fill="#333">13.5~27</text>
+<rect x="160" y="331" width="294.0" height="10" fill="#1f77b4" rx="2" opacity="0.2"/>
+<rect x="160" y="331" width="223.5" height="10" fill="#1f77b4" rx="2" opacity="0.45"/>
+<text x="458.0" y="339" font-size="9.5" fill="#666">4.5~9.0</text>
+<text x="150" y="364" font-size="12" fill="#333" text-anchor="end" font-weight="bold">GLM-5.4</text>
+<rect x="160" y="356" width="409.5" height="14" fill="#9467bd" rx="2" opacity="0.9"/>
+<text x="573.5" y="367" font-size="10.5" fill="#333">28</text>
+<rect x="160" y="375" width="282.0" height="10" fill="#9467bd" rx="2" opacity="0.35"/>
+<text x="446.0" y="383" font-size="9.5" fill="#666">8.0</text>
+<text x="150" y="408" font-size="12" fill="#333" text-anchor="end" font-weight="bold">Qwen4-Max</text>
+<rect x="160" y="400" width="416.5" height="14" fill="#ff7f0e" rx="2" opacity="0.9"/>
+<text x="580.5" y="411" font-size="10.5" fill="#333">30</text>
+<rect x="160" y="419" width="304.7" height="10" fill="#ff7f0e" rx="2" opacity="0.35"/>
+<text x="468.7" y="427" font-size="9.5" fill="#666">10.0</text>
+<text x="150" y="452" font-size="12" fill="#333" text-anchor="end" font-weight="bold">GPT-6.1 Terra</text>
+<rect x="160" y="444" width="432.2" height="14" fill="#2ca02c" rx="2" opacity="0.9"/>
+<text x="596.2" y="455" font-size="10.5" fill="#333">≈35</text>
+<rect x="160" y="463" width="268.5" height="10" fill="#2ca02c" rx="2" opacity="0.35"/>
+<text x="432.5" y="471" font-size="9.5" fill="#666">≈7.0</text>
+<text x="150" y="496" font-size="12" fill="#333" text-anchor="end" font-weight="bold">GPT-6.2 Sol</text>
+<rect x="160" y="488" width="502.7" height="14" fill="#2ca02c" rx="2" opacity="0.9"/>
 <text x="666.7" y="499" font-size="10.5" fill="#333">≈70</text>
-<rect x="160" y="507" width="339.0" height="10" fill="#d62728" rx="2" opacity="0.35"/>
+<rect x="160" y="507" width="339.0" height="10" fill="#2ca02c" rx="2" opacity="0.35"/>
 <text x="503.0" y="515" font-size="9.5" fill="#666">≈14.0</text>
-<text x="150" y="540" font-size="12" fill="#333" text-anchor="end" font-weight="bold">Claude Opus 5.5</text>
-<rect x="160" y="532" width="573.2" height="14" fill="#d62728" rx="2" opacity="0.9"/>
-<text x="737.2" y="543" font-size="10.5" fill="#333">≈140</text>
-<rect x="160" y="551" width="409.5" height="10" fill="#d62728" rx="2" opacity="0.35"/>
-<text x="573.5" y="559" font-size="9.5" fill="#666">≈28.0</text>
-<text x="150" y="584" font-size="12" fill="#333" text-anchor="end" font-weight="bold">GPT-6.3 Astra</text>
-<rect x="160" y="576" width="643.7" height="14" fill="#2ca02c" rx="2" opacity="0.9"/>
-<text x="807.7" y="587" font-size="10.5" fill="#333">≈280</text>
-<rect x="160" y="595" width="480.0" height="10" fill="#2ca02c" rx="2" opacity="0.35"/>
-<text x="644.0" y="603" font-size="9.5" fill="#666">≈56.0</text>
-<text x="150" y="628" font-size="12" fill="#333" text-anchor="end" font-weight="bold">Claude Fable 5.2</text>
-<rect x="160" y="620" width="643.7" height="14" fill="#d62728" rx="2" opacity="0.9"/>
+<text x="150" y="540" font-size="12" fill="#333" text-anchor="end" font-weight="bold">Claude Sonnet 5.5</text>
+<rect x="160" y="532" width="502.7" height="14" fill="#d62728" rx="2" opacity="0.9"/>
+<text x="666.7" y="543" font-size="10.5" fill="#333">≈70</text>
+<rect x="160" y="551" width="339.0" height="10" fill="#d62728" rx="2" opacity="0.35"/>
+<text x="503.0" y="559" font-size="9.5" fill="#666">≈14.0</text>
+<text x="150" y="584" font-size="12" fill="#333" text-anchor="end" font-weight="bold">Claude Opus 5.5</text>
+<rect x="160" y="576" width="573.2" height="14" fill="#d62728" rx="2" opacity="0.9"/>
+<text x="737.2" y="587" font-size="10.5" fill="#333">≈140</text>
+<rect x="160" y="595" width="409.5" height="10" fill="#d62728" rx="2" opacity="0.35"/>
+<text x="573.5" y="603" font-size="9.5" fill="#666">≈28.0</text>
+<text x="150" y="628" font-size="12" fill="#333" text-anchor="end" font-weight="bold">GPT-6.3 Astra</text>
+<rect x="160" y="620" width="643.7" height="14" fill="#2ca02c" rx="2" opacity="0.9"/>
 <text x="807.7" y="631" font-size="10.5" fill="#333">≈280</text>
-<rect x="160" y="639" width="480.0" height="10" fill="#d62728" rx="2" opacity="0.35"/>
+<rect x="160" y="639" width="480.0" height="10" fill="#2ca02c" rx="2" opacity="0.35"/>
 <text x="644.0" y="647" font-size="9.5" fill="#666">≈56.0</text>
-<rect x="160" y="702" width="14" height="8" fill="#1f77b4" rx="1" opacity="0.9"/><text x="178" y="710" font-size="9.5" fill="#555">输出价（深色=空闲，浅色延伸=高峰）</text>
-<rect x="410" y="702" width="14" height="8" fill="#1f77b4" rx="1" opacity="0.35"/><text x="428" y="710" font-size="9.5" fill="#555">输入价（缓存未命中）</text>
+<text x="150" y="672" font-size="12" fill="#333" text-anchor="end" font-weight="bold">Claude Fable 5.2</text>
+<rect x="160" y="664" width="643.7" height="14" fill="#d62728" rx="2" opacity="0.9"/>
+<text x="807.7" y="675" font-size="10.5" fill="#333">≈280</text>
+<rect x="160" y="683" width="480.0" height="10" fill="#d62728" rx="2" opacity="0.35"/>
+<text x="644.0" y="691" font-size="9.5" fill="#666">≈56.0</text>
+<rect x="160" y="746" width="14" height="8" fill="#1f77b4" rx="1" opacity="0.9"/><text x="178" y="754" font-size="9.5" fill="#555">输出价（深色=空闲，浅色延伸=高峰）</text>
+<rect x="410" y="746" width="14" height="8" fill="#1f77b4" rx="1" opacity="0.35"/><text x="428" y="754" font-size="9.5" fill="#555">输入价（缓存未命中）</text>
 </svg></div>
 
-> 📌 **怎么读价格图**：模型自上而下按输出价从低到高排列，横轴是元/百万 tokens（对数刻度）。每个模型两条横柱：上方深色=输出、下方浅色=输入（缓存未命中）；DeepSeek 的条为「空闲~高峰」区间（深色段=空闲，浅色延伸=高峰）。一眼可见：**GLM-5.3-Flash 输出最低（2.8 元），GPT-6.3 Astra 与 Claude Fable 5.2 最高（≈280 元，相差约 100 倍）**。
+> 📌 **怎么读价格图**：模型自上而下按输出价从低到高排列，横轴是元/百万 tokens（对数刻度）。每个模型两条横柱：上方深色=输出、下方浅色=输入（缓存未命中）；DeepSeek 的条为「空闲~高峰」区间（深色段=空闲，浅色延伸=高峰）。一眼可见：**Qwen3.8-Flash 输出最低（2.7 元），紧接 GLM-5.3-Flash（2.8 元）；GPT-6.3 Astra 与 Claude Fable 5.2 最高（≈280 元，相差约 104 倍）**。
 
 ### 能力对比：跨厂商 Terminal-Bench 4.1 + DeepSeek 代际跃升
 
@@ -280,9 +287,9 @@ categories: ai
 
 **梯队速览（完整排序可点表头）：**
 
-- **输出价**：GLM-5.3-Flash（2.8）最低，GPT-6 Luna / Claude Haiku 5.5（≈3.5）紧随，DeepSeek V4.1-Flash 4.0 / 8.0；最高为 GPT-6.3 Astra 与 Claude Fable 5.2（≈280，与地板价相差约 100 倍）。相对 V4.1-Flash 空闲价：FlashX 1.75×、Pro 3.4~6.8×、GLM-5.4 7×、Qwen 9×、Sol / Sonnet 5.5 17.5×、Opus 5.5 35×、Astra / Fable 5.2 70×。
-- **输入（未命中）**：GPT-6 Luna / Haiku 5.5（≈0.7）与 GLM-5.3-Flash（0.8）最低；DeepSeek V4.1-Flash 1.0 / 2.0，Pro 4.5 / 9.0；最高为 Astra / Fable 5.2（≈56）。
-- **缓存命中**：DeepSeek V4.1-Flash 0.02（命中/未命中 1/50）仍最低，其后 GPT-6 Luna / Haiku 5.5 ≈0.07（1/10）、DeepSeek V4-Pro 0.15（1/30）、GLM-5.3-Flash 0.23（1/3.5）；最高 GPT-6.3 Astra ≈2.8。
+- **输出价**：Qwen3.8-Flash（2.7）最低，GLM-5.3-Flash（2.8）紧随，GPT-6 Luna / Claude Haiku 5.5（≈3.5），DeepSeek V4.1-Flash 4.0 / 8.0；最高为 GPT-6.3 Astra 与 Claude Fable 5.2（≈280，与地板价相差约 104 倍）。相对 V4.1-Flash 空闲价：Qwen3.8-Flash 低 32.5%、GLM-5.3-Flash 低 30%、FlashX 1.75×、Pro 3.4~6.8×、GLM-5.4 7×、Qwen4-Max 7.5×、Sol / Sonnet 5.5 17.5×、Opus 5.5 35×、Astra / Fable 5.2 70×。
+- **输入（未命中）**：GPT-6 Luna / Haiku 5.5（≈0.7）最低，Qwen3.8-Flash / GLM-5.3-Flash（0.8）紧随；DeepSeek V4.1-Flash 1.0 / 2.0，Pro 4.5 / 9.0；Qwen4-Max 10；最高为 Astra / Fable 5.2（≈56）。
+- **缓存命中**：DeepSeek V4.1-Flash 0.02（命中/未命中 1/50）仍最低，其后 GPT-6 Luna / Haiku 5.5 ≈0.07（1/10）、Qwen3.8-Flash 0.1（1/8）、DeepSeek V4-Pro 0.15（1/30）、GLM-5.3-Flash 0.23（1/3.5）、Qwen4-Max 0.5（1/20）；最高 GPT-6.3 Astra ≈2.8。
 
 **能力梯队（官方 / 第三方口径）：**
 
@@ -296,12 +303,12 @@ categories: ai
 | GPT-6.3 Astra | Terminal-Bench 4.1 **67.3%**；1.05M 上下文 / 128K 输出；原生音视频；24h 持久模式 | OpenAI 官方 + 量子位 |
 | Claude Opus 5.5 | Terminal-Bench 4.1 **65.8%**；1M 上下文；输入 $4 / 输出 $20 | Anthropic 官方 + 量子位 |
 | Claude Fable 5.2 | Terminal-Bench 4.1 **65.8%**；输入 $8 / 输出 $40 | Anthropic 官方 + 量子位 |
-| Qwen3.8-Max | 2.4T MoE；1M 上下文；原生视觉理解；长程任务自主规划 | 阿里云官方 |
+| Qwen4-Max | 新一代旗舰多模态：文本/图像/视频理解 + 深度思考；1M 上下文；最大输出 128K（思考 256K） | 阿里云官方 |
 | Gemini 4 Neon | Terminal-Bench 4.1 **61.2%** | 量子位 |
 
 **横向三点**：
 
-1. **输出侧**：GLM-5.3-Flash（2.8 元）为地板价；GPT-6 Luna / Claude Haiku 5.5（≈3.5 元）紧随；DeepSeek V4.1-Flash 空闲 4 元；国际旗舰 GPT-6.3 Astra 与 Claude Fable 5.2 同处 ≈280 元档。
+1. **输出侧**：Qwen3.8-Flash（2.7 元）为地板价，GLM-5.3-Flash（2.8 元）紧随；GPT-6 Luna / Claude Haiku 5.5（≈3.5 元）；DeepSeek V4.1-Flash 空闲 4 元；国际旗舰 GPT-6.3 Astra 与 Claude Fable 5.2 同处 ≈280 元档。
 2. **输入侧（重缓存负载）**：DeepSeek 命中价 0.02 元仍断层领先——约为 GPT-6 Luna（0.07 元）的 1/3.5、GLM-5.3-Flash（0.23 元）的 1/11.5，仍是 Agent 多轮 / 工具循环最优解。
 3. **第三方托管**（OpenRouter 上的 DeepInfra 等）：Flash 档第三方普遍更便宜（输入 $0.08~0.14 vs 官方高峰 $0.30）；Pro 档官方空闲价仍无人能敌。
 
@@ -329,7 +336,9 @@ categories: ai
 |---|---|---|---|
 | GPT-5.6 | Sol | 5 / 30 | 上一代；Luna≈1.4/8.4 元、Terra≈14/84 元（本文旧表） |
 | GPT-6 | Sol | 2 / 10 | 同档价格大幅下调 |
+| GPT-6 | Astra | 10 / 50（缓存 1.00） | 上一代旗舰 |
 | GPT-6.2 | Sol | 2 / 10（缓存 0.20→0.10） | 缓存命中原价减半 |
+| GPT-6.2 | Astra | 8 / 40（缓存 0.40） | 旗舰降价 20% |
 | GPT-6.1 / GPT-6 | Terra / Luna | 1 / 5；0.10 / 0.50 | 视觉推理；高吞吐最低价档 |
 | GPT-6.3 | Astra | 8 / 40（缓存 0.40） | 12/11 发布：原生音视频、24h 持久模式、TB4.1 67.3% |
 
@@ -356,9 +365,15 @@ categories: ai
 | GLM-5.4 | 8/28（命中 2） | 首款 Loop Transformer；新增视觉理解；视频/游戏/3D/机械设计「泛 Coding」；1M 上下文 |
 | GLM-5.3-Flash → FlashX | 0.8/2.8（命中 0.23）→ 2/7（命中 0.57） | 原生多模态；FlashX 更强、价格约 2.5 倍 |
 
-### 阿里 Qwen：Qwen3.8-Max 进入 2.4T MoE 旗舰档
+### 阿里 Qwen：Qwen4-Max 接棒新一代旗舰
 
-Qwen3.8-Max：2.4 万亿参数 MoE，1M 上下文，原生视觉理解，输入 12 / 输出 36 / 缓存命中 1.5 元（Batch 5 折，Batch 输出 18 元）；可自主编程十余天交付完整项目，官方定位法律、金融、设计等专业长程任务。
+| 代际 | 代表模型 | 输入 / 输出（元/百万） | 关键变化 |
+|---|---|---|---|
+| Qwen3.8 | Qwen3.8-Max | 12 / 36（命中 1.5） | 2.4T MoE；1M 上下文；原生视觉；可自主编程十余天交付完整项目 |
+| Qwen3.8 | Qwen3.8-Flash | 0.8 / 2.7（命中 0.1） | 最新多模态 Flash；1M 上下文；高并发低成本 |
+| **Qwen4** | **Qwen4-Max** | **10 / 30（命中 0.5）** | 新一代旗舰多模态：文本生成 + 图片/视频理解 + 深度思考；1M（最大输入 991K / 输出 128K，思考 256K）；Batch 5 折 |
+
+> Qwen3.8-Max 为上一代 2.4 万亿参数 MoE 旗舰，官方定位法律、金融、设计等专业长程任务；Qwen4-Max 价格更低（10/30 vs 12/36）且新增视频理解。
 
 ---
 
@@ -426,7 +441,7 @@ GLM-5.3-Flash / FlashX 为 GLM-5 系列首个原生多模态模型：总参数�
 | 智谱 | GLM-5.4 / GLM-5.3-Flash / FlashX | 28 / 2.8 / 7 | [open.bigmodel.cn](https://open.bigmodel.cn)（开放平台）· 国际站 [z.ai](https://z.ai) |
 | OpenAI | GPT-6.3 Astra / Sol / Terra / Luna | ≈280 / ≈70 / ≈35 / ≈3.5 | [platform.openai.com](https://platform.openai.com)（API 平台） |
 | Anthropic | Opus 5.5 / Sonnet 5.5 / Fable 5.2 | ≈140 / ≈70 / ≈280 | [console.anthropic.com](https://console.anthropic.com)（Console） |
-| 阿里云 | Qwen3.8-Max | 36 | [bailian.console.aliyun.com](https://bailian.console.aliyun.com)（百炼） |
+| 阿里云 | Qwen4-Max / Qwen3.8-Flash | 30 / 2.7 | [bailian.console.aliyun.com](https://bailian.console.aliyun.com)（百炼） |
 
 > 开源自托管入口：GLM-5.3-Flash 权重发布于 [huggingface.co/zai-org/GLM-5.3-Flash](https://huggingface.co/zai-org/GLM-5.3-Flash)（MIT License）。
 
@@ -466,9 +481,9 @@ GLM-5.3-Flash / FlashX 为 GLM-5 系列首个原生多模态模型：总参数�
 | 任务类型 | 推荐模型 | 价格参考 | 理由 |
 |---|---|---|---|
 | 批量/离线（夜间跑批、数据清洗） | **GLM-5.3-Flash / V4.1-Flash 空闲时段** | 2.8 / 4 元/百万输出 | 谷价低；夜间 + 周末省 50% |
-| 高频实时对话（客服、聊天机器人） | **V4.1-Flash / GPT-6 Luna** | 8（高峰）/ ≈3.5 元 | 2500 并发；低延迟高吞吐 |
+| 高频实时对话（客服、聊天机器人） | **V4.1-Flash / GPT-6 Luna / Qwen3.8-Flash** | 8（高峰）/ ≈3.5 / 2.7 元 | 2500 并发；低延迟高吞吐 |
 | Agent 多轮（编码助手、工具调用） | **V4.1-Flash + 高缓存命中** | 命中输入仅 0.02 元 | 固定前缀 → 命中率 60%+，输入几乎免费；Agent 基准同价位第一 |
-| 视觉/多模态（看图、界面操作） | **V4.1-Flash / GLM-5.4 / Qwen3.8-Max** | 4 / 28 / 36 元 | 均原生多模态；12/14 起 Flash 支持授权后电脑操作（CUA）；GLM 支持开源自部署 |
+| 视觉/多模态（看图、界面操作） | **V4.1-Flash / GLM-5.4 / Qwen4-Max** | 4 / 28 / 30 元 | 均原生多模态；12/14 起 Flash 支持授权后电脑操作（CUA）；Qwen4-Max 支持视频理解 |
 | 复杂推理/长文档（分析、总结、结构化） | **V4-Pro 空闲时段** | 13.5 元/百万输出 | HLE 42.7（带工具 60.0），约为 Fable 5 报道性能的 97%，价格仅 1/26 |
 | 高质量编码/深度研究（关键场景不差钱） | **GPT-6.3 Astra / Claude Opus 5.5 / Fable 5.2** | ≈280 / ≈140 / ≈280 元 | 能力天花板；GPT-6.3 Astra TB4.1 67.3% 居首，Opus 5.5 性价比更高 |
 
@@ -504,7 +519,8 @@ GLM-5.3-Flash / FlashX 为 GLM-5 系列首个原生多模态模型：总参数�
 | 2026-12-01 | DeepSeek 开源生产级推理代码 DeepInfer；昇腾 950DT 承接 V4.1-Flash 线上流量 |
 | 2026-12-11 | OpenAI 发布 **GPT-6.3 Astra**（$8/$40，原生音视频，24h 持久模式，TB4.1 67.3%）；GPT-6.2 Sol 为 $2/$10 |
 | 2026-12-14 | **DeepSeek-V4.1-Flash-1214 发布**：英伟达 + 昇腾 950DT 联合训练，支持 CUA 电脑操作，价格不变 |
-| 2026-12-15 | 本文 v3.2 → v3.8 更新（校准 1214 数据、口径勘误、同步 GLM-5.4 / Claude 5.5 / Qwen3.8-Max / GPT-6.3 Astra；恢复排序交互并新增对比图） |
+| 2026-12（官网） | 阿里云上线 **Qwen4-Max**（10/30，1M，多模态旗舰）与 **Qwen3.8-Flash**（0.8/2.7）；上一代 Qwen3.8-Max 12/36 |
+| 2026-12-15 | 本文 v3.2 → v3.9 更新（校准 1214 数据、口径勘误、同步 GLM-5.4 / Claude 5.5 / GPT-6.3 Astra / Qwen4-Max；恢复排序交互并更新图表） |
 
 ---
 
@@ -515,5 +531,5 @@ GLM-5.3-Flash / FlashX 为 GLM-5 系列首个原生多模态模型：总参数�
 - 智谱官方文档（[GLM-5.4](https://docs.bigmodel.cn/cn/guide/models/glm-5.4)、[GLM-5.3-Flash/FlashX](https://docs.bigmodel.cn/cn/guide/models/vlm/glm-5.3-flash)、[API 定价](https://docs.bigmodel.cn/cn/guide/start/pricing)）；Hugging Face（[zai-org/GLM-5.3-Flash](https://huggingface.co/zai-org/GLM-5.3-Flash)）
 - Anthropic 官方定价与模型页（[claude.com/pricing](https://claude.com/pricing)、[Claude Opus](https://www.anthropic.com/claude/opus)、[Claude Sonnet](https://www.anthropic.com/claude/sonnet)）
 - OpenAI GPT-6.3 Astra 发布与定价（[learn.chatgpt.com](https://learn.chatgpt.com/)、[opentools.ai GPT-6 系列说明](https://opentools.ai/news/gpt-6-models-explained-astra-sol-terra-luna)）；量子位《GPT-6.3 Astra 发布！打通原生音视频，24 小时持续思考》（2026-12-13）
-- 阿里云千问 [Qwen3.8-Max 模型页](https://www.qianwenai.com/models/qwen3.8-max)
+- 阿里云千问 [Qwen4-Max](https://www.qianwenai.com/models/qwen4-max)、[Qwen3.8-Flash](https://www.qianwenai.com/models/qwen3.8-flash)、[Qwen3.8-Max](https://www.qianwenai.com/models/qwen3.8-max) 模型页
 - Artificial Analysis 综合智能指数；微信公众号《GLM-5.3 Flash 来了！比 DeepSeek 更强、更便宜》；微信公众号「爱范儿」《实测 DeepSeek 大更新：华为昇腾联调，「大肥鱼」也能控电脑》；DeepSeek 更新日志 12/14 条与 [DeepSeek-V4.1-Flash-1214](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214) 权重页
