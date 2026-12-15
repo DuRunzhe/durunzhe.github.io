@@ -8,6 +8,7 @@ categories: ai
 
 ## 版本与更新记录
 
+> **v3.7** · 2026-12-15（合并能力图为双面板；梯队三表压成速览；其余不变）
 > **v3.6** · 2026-12-15（恢复点击表头排序；结构重组：最新模型横评 → 同厂代际对比 → 历史价格；新增价格条形图、Terminal-Bench 4.1 对比图、DeepSeek 代际跃升图；同步 12 月最新模型）
 > **v3.5** · 2026-12-15（恢复 SVG 价格条形图，其余保持压缩版）
 > **v3.4** · 2026-12-15（全篇压缩：删重复表述，数据、结论不变）
@@ -196,11 +197,12 @@ categories: ai
 
 > 📌 **怎么读价格图**：模型自上而下按输出价从低到高排列，横轴是元/百万 tokens（对数刻度）。每个模型两条横柱：上方深色=输出、下方浅色=输入（缓存未命中）；DeepSeek 的条为「空闲~高峰」区间（深色段=空闲，浅色延伸=高峰）。一眼可见：**GLM-5.3-Flash 输出最低（2.8 元），GPT-6.3 Astra 与 Claude Fable 5.2 最高（≈280 元，相差约 100 倍）**。
 
-### 能力对比：Terminal-Bench 4.1
+### 能力对比：跨厂商 Terminal-Bench 4.1 + DeepSeek 代际跃升
 
 <div style="margin:16px auto;">
-<svg viewBox="0 0 860 300" xmlns="http://www.w3.org/2000/svg" role="img" style="width:100%;height:auto;max-width:840px;font-family:-apple-system,Segoe UI,Microsoft YaHei,sans-serif;">
-<text x="20" y="22" font-size="15" font-weight="bold" fill="#222">Terminal-Bench 4.1 对比（%，2026-12）</text>
+<svg viewBox="0 0 860 646" xmlns="http://www.w3.org/2000/svg" role="img" style="width:100%;height:auto;max-width:840px;font-family:-apple-system,Segoe UI,Microsoft YaHei,sans-serif;">
+<text x="20" y="22" font-size="15" font-weight="bold" fill="#222">能力对比：跨厂商 Terminal-Bench 4.1 与 DeepSeek 代际跃升（%）</text>
+<text x="20" y="42" font-size="11" fill="#666">① 跨厂商 Terminal-Bench 4.1（2026-12）</text>
 <text x="182" y="67" font-size="12" fill="#333" text-anchor="end" font-weight="bold">GPT-6.3 Astra</text>
 <rect x="190" y="50" width="605.7" height="22" fill="#2ca02c" rx="3" opacity="0.85"/>
 <text x="801.7" y="66" font-size="11" fill="#333" font-weight="bold">67.3</text>
@@ -217,36 +219,36 @@ categories: ai
 <rect x="190" y="218" width="549.9" height="22" fill="#1f77b4" rx="3" opacity="0.85"/>
 <text x="745.9" y="234" font-size="11" fill="#333" font-weight="bold">61.1</text>
 <text x="190" y="292" font-size="9" fill="#888">横轴：得分（0–70）；来源：OpenAI / Anthropic / 量子位</text>
+<line x1="20" y1="314" x2="840" y2="314" stroke="#e5e5e5" stroke-width="1"/>
+<text x="20" y="342" font-size="11" fill="#666">② DeepSeek V4.1-Flash 代际跃升：9/10 → 1017</text>
+<text x="192" y="376" font-size="12" fill="#333" text-anchor="end" font-weight="bold">DeepSWE v1.1</text>
+<rect x="200" y="354" width="502.9" height="18" fill="#9ecae1" rx="2"/>
+<text x="707.9" y="367" font-size="10.5" fill="#333">74.2</text>
+<rect x="200" y="378" width="521.9" height="18" fill="#1f77b4" rx="2"/>
+<text x="726.9" y="391" font-size="10.5" fill="#333">77.0</text>
+<text x="810" y="416" font-size="9" fill="#888" text-anchor="end">浅色=9/10，深色=1017</text>
+<text x="192" y="460" font-size="12" fill="#333" text-anchor="end" font-weight="bold">Terminal-Bench 4.0</text>
+<rect x="200" y="438" width="211.5" height="18" fill="#9ecae1" rx="2"/>
+<text x="416.5" y="451" font-size="10.5" fill="#333">31.2</text>
+<rect x="200" y="462" width="286.7" height="18" fill="#1f77b4" rx="2"/>
+<text x="491.7" y="475" font-size="10.5" fill="#333">42.3</text>
+<text x="810" y="500" font-size="9" fill="#888" text-anchor="end">浅色=9/10，深色=1017</text>
+<text x="192" y="544" font-size="12" fill="#333" text-anchor="end" font-weight="bold">HLE</text>
+<rect x="200" y="522" width="249.4" height="18" fill="#9ecae1" rx="2"/>
+<text x="454.4" y="535" font-size="10.5" fill="#333">36.8</text>
+<rect x="200" y="546" width="288.7" height="18" fill="#1f77b4" rx="2"/>
+<text x="493.7" y="559" font-size="10.5" fill="#333">42.6</text>
+<text x="810" y="584" font-size="9" fill="#888" text-anchor="end">浅色=9/10，深色=1017</text>
+<text x="200" y="638" font-size="9" fill="#888">来源：DeepSeek 官方更新日志（9/10、10/17）；1214 版在 Terminal-Bench 4.1 达 61.1%</text>
 </svg></div>
 
-> 📌 2026-12 公布的 Terminal-Bench 4.1 得分（%）：GPT-6.3 Astra 以 67.3% 居首，Claude Opus 5.5 与 Fable 5.2 并列 65.8%，Gemini 4 Neon 61.2%，DeepSeek V4.1-Flash-1214 61.1%。
+> 📌 **怎么读能力图**：上半部分为跨厂商 Terminal-Bench 4.1 得分，GPT-6.3 Astra 以 67.3% 居首，Claude Opus 5.5 与 Fable 5.2 并列 65.8%，Gemini 4 Neon 61.2%，DeepSeek V4.1-Flash-1214 61.1%；下半部分为 DeepSeek V4.1-Flash 代际跃升（9/10 → 1017）：DeepSWE v1.1 74.2 → 77.0，Terminal-Bench 4.0 31.2 → 42.3，HLE 36.8 → 42.6。
 
-**价格梯队（按输出价从低到高，相对 V4.1-Flash 空闲价 4.0 元）：**
+**梯队速览（完整排序可点表头）：**
 
-| 模型 | 输出价（元） | 相对 |
-|---|---|---|
-| GLM-5.3-Flash | 2.8 | 低 30% |
-| GPT-6 Luna / Claude Haiku 5.5 | ≈3.5 | 低约 13% |
-| DeepSeek V4.1-Flash | 4.0 / 8.0 | 基准 |
-| GLM-5.3-FlashX | 7 | 高 1.75 倍 |
-| DeepSeek V4-Pro | 13.5 / 27.0 | 高 3.4~6.8 倍 |
-| GLM-5.4 | 28 | 高 7 倍 |
-| GPT-6.1 Terra | ≈35 | 高 8.75 倍 |
-| Qwen3.8-Max | 36 | 高 9 倍 |
-| GPT-6.2 Sol / Claude Sonnet 5.5 | ≈70 | 高 17.5 倍 |
-| Claude Opus 5.5 | ≈140 | 高 35 倍 |
-| GPT-6.3 Astra / Claude Fable 5.2 | ≈280 | 高 70 倍 |
-
-**输入梯队（按缓存未命中价从低到高）：** GPT-6 Luna / Claude Haiku 5.5 ≈0.7 → GLM-5.3-Flash 0.8 → DeepSeek V4.1-Flash 1.0 / 2.0 → GLM-5.3-FlashX 2 → DeepSeek V4-Pro 4.5 / 9.0 → GPT-6.1 Terra ≈7 → GLM-5.4 8 → Qwen3.8-Max 12 → GPT-6.2 Sol / Claude Sonnet 5.5 ≈14 → Claude Opus 5.5 ≈28 → GPT-6.3 Astra / Claude Fable 5.2 ≈56。
-
-**缓存命中梯队（DeepSeek 仍居首）：**
-
-| 模型 | 命中价 | 命中 / 未命中 |
-|---|---|---|
-| DeepSeek V4.1-Flash | 0.02 / 0.04 | 1 / 50 |
-| DeepSeek V4-Pro | 0.15 / 0.30 | 1 / 30 |
-| GLM-5.3-Flash | 0.23 | 1 / 3.5 |
-| GPT-6 Luna / Claude Haiku 5.5 | ≈0.07 | 1 / 10 |
+- **输出价**：GLM-5.3-Flash（2.8）最低，GPT-6 Luna / Claude Haiku 5.5（≈3.5）紧随，DeepSeek V4.1-Flash 4.0 / 8.0；最高为 GPT-6.3 Astra 与 Claude Fable 5.2（≈280，与地板价相差约 100 倍）。相对 V4.1-Flash 空闲价：FlashX 1.75×、Pro 3.4~6.8×、GLM-5.4 7×、Qwen 9×、Sol / Sonnet 5.5 17.5×、Opus 5.5 35×、Astra / Fable 5.2 70×。
+- **输入（未命中）**：GPT-6 Luna / Haiku 5.5（≈0.7）与 GLM-5.3-Flash（0.8）最低；DeepSeek V4.1-Flash 1.0 / 2.0，Pro 4.5 / 9.0；最高为 Astra / Fable 5.2（≈56）。
+- **缓存命中**：DeepSeek V4.1-Flash 0.02（命中/未命中 1/50）仍最低，其后 GPT-6 Luna / Haiku 5.5 ≈0.07（1/10）、DeepSeek V4-Pro 0.15（1/30）、GLM-5.3-Flash 0.23（1/3.5）；最高 GPT-6.3 Astra ≈2.8。
 
 **能力梯队（官方 / 第三方口径）：**
 
@@ -285,31 +287,7 @@ categories: ai
 | V4.1-Flash-1214 | 2026-12-14 | deepseek-flash | 不变 | TB4.1 61.1、OSWorld 83.3*、CUA 电脑操作 |
 | V4-Pro 线 | 2026-05 → 08-17 → 09-10 | deepseek-v4-pro | 6.0 → 13.5 / 27.0 → 不变 | HLE 42.7（带工具 60.0）、TB2.1 87.9、DeepSWE 62.7 |
 
-<div style="margin:16px auto;">
-<svg viewBox="0 0 860 288" xmlns="http://www.w3.org/2000/svg" role="img" style="width:100%;height:auto;max-width:840px;font-family:-apple-system,Segoe UI,Microsoft YaHei,sans-serif;">
-<text x="20" y="22" font-size="15" font-weight="bold" fill="#222">DeepSeek V4.1-Flash 代际跃升：9/10 → 1017（%）</text>
-<text x="192" y="72" font-size="12" fill="#333" text-anchor="end" font-weight="bold">DeepSWE v1.1</text>
-<rect x="200" y="50" width="502.9" height="18" fill="#9ecae1" rx="2"/>
-<text x="707.9" y="63" font-size="10.5" fill="#333">74.2</text>
-<rect x="200" y="74" width="521.9" height="18" fill="#1f77b4" rx="2"/>
-<text x="726.9" y="87" font-size="10.5" fill="#333">77.0</text>
-<text x="810" y="102" font-size="9" fill="#888" text-anchor="end">浅色=9/10，深色=1017</text>
-<text x="192" y="136" font-size="12" fill="#333" text-anchor="end" font-weight="bold">Terminal-Bench 4.0</text>
-<rect x="200" y="114" width="211.5" height="18" fill="#9ecae1" rx="2"/>
-<text x="416.5" y="127" font-size="10.5" fill="#333">31.2</text>
-<rect x="200" y="138" width="286.7" height="18" fill="#1f77b4" rx="2"/>
-<text x="491.7" y="151" font-size="10.5" fill="#333">42.3</text>
-<text x="810" y="166" font-size="9" fill="#888" text-anchor="end">浅色=9/10，深色=1017</text>
-<text x="192" y="200" font-size="12" fill="#333" text-anchor="end" font-weight="bold">HLE</text>
-<rect x="200" y="178" width="249.4" height="18" fill="#9ecae1" rx="2"/>
-<text x="454.4" y="191" font-size="10.5" fill="#333">36.8</text>
-<rect x="200" y="202" width="288.7" height="18" fill="#1f77b4" rx="2"/>
-<text x="493.7" y="215" font-size="10.5" fill="#333">42.6</text>
-<text x="810" y="230" font-size="9" fill="#888" text-anchor="end">浅色=9/10，深色=1017</text>
-<text x="200" y="280" font-size="9" fill="#888">来源：DeepSeek 官方更新日志（9/10、10/17）</text>
-</svg></div>
-
-> 📌 DeepSeek V4.1-Flash 代际跃升（9/10 → 1017，官方口径）：DeepSWE v1.1 74.2 → 77.0，Terminal-Bench 4.0 31.2 → 42.3，HLE 36.8 → 42.6；1214 版在 Terminal-Bench 4.1 上达 61.1%。
+> 📌 DeepSeek V4.1-Flash 代际能力对比见上方「能力对比」图下半部分；1214 版在 Terminal-Bench 4.1 上达 61.1%。
 
 ### OpenAI：GPT-5.6 → GPT-6 → GPT-6.3，同档大幅降价后旗舰再上探
 
@@ -492,7 +470,7 @@ GLM-5.3-Flash / FlashX 为 GLM-5 系列首个原生多模态模型：总参数�
 | 2026-12-01 | DeepSeek 开源生产级推理代码 DeepInfer；昇腾 950DT 承接 V4.1-Flash 线上流量 |
 | 2026-12-11 | OpenAI 发布 **GPT-6.3 Astra**（$8/$40，原生音视频，24h 持久模式，TB4.1 67.3%）；GPT-6.2 Sol 为 $2/$10 |
 | 2026-12-14 | **DeepSeek-V4.1-Flash-1214 发布**：英伟达 + 昇腾 950DT 联合训练，支持 CUA 电脑操作，价格不变 |
-| 2026-12-15 | 本文 v3.2 → v3.6 更新（校准 1214 数据、口径勘误、同步 GLM-5.4 / Claude 5.5 / Qwen3.8-Max / GPT-6.3 Astra；恢复排序交互并新增对比图） |
+| 2026-12-15 | 本文 v3.2 → v3.7 更新（校准 1214 数据、口径勘误、同步 GLM-5.4 / Claude 5.5 / Qwen3.8-Max / GPT-6.3 Astra；恢复排序交互并新增对比图） |
 
 ---
 
