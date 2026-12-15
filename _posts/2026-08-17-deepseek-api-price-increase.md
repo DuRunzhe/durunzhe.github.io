@@ -8,12 +8,13 @@ categories: ai
 
 ## 版本与更新记录
 
+> **v3.2** · 2026-12-15（对照官方更新日志校准 1214 数据，补 10/17、11/13 节点）
 > **v3.1** · 2026-12-15（DeepSeek V4.1-Flash-1214 发布：昇腾 950DT 联合训练 + CUA 电脑操作；同价）
 > **v3.0** · 2026-09-15（结构重组：横评 → 价格史 → 购买 → 建议 → 选型 → 时间线）
 > **v2.2** · 2026-09-15（V4.1-Flash 换代发布；峰谷时段确认工作日）
 > **v2.1** · 2026-09-09（Flash 系列降价）· **v2.0** 2026-08-27（GLM-5.3-Flash 入局）· **初版** 2026-08-17
 
-2026 年 8 月 13 日 DeepSeek 官宣 API 调价、8 月 17 日零点生效；9 月 10 日 Flash 线降价并换代为 V4.1-Flash；12 月 14 日再发布 1214 版（昇腾 950DT 联合训练、支持电脑操作），价格不变。本文把历次价格版本、模型横评、购买入口、选型建议一次讲清。
+2026 年 8 月 13 日 DeepSeek 官宣 API 调价、8 月 17 日零点生效；9 月 10 日 Flash 线降价并换代为 V4.1-Flash；10 月 17 日迭代 1017 版，11 月 13 日开放全家桶应用 API；12 月 14 日再发布 1214 版（昇腾 950DT 联合训练、支持电脑操作），价格不变。本文把历次价格版本、模型横评、购买入口、选型建议一次讲清。
 
 ---
 
@@ -188,7 +189,7 @@ categories: ai
 | 模型 | 关键能力指标 | 口径 |
 |---|---|---|
 | DeepSeek V4.1-Flash | Terminal-Bench 2.1 **90.6** / DeepSWE 74.2 / GPQA Diamond 90.9 | DeepSeek 官方 9/10 |
-| DeepSeek V4.1-Flash-1214 | Terminal-Bench 4.1 **61.1%**（38.9→61.1）/ SWE-sweep 13.1 / OSWorld V2.1 83.3 | DeepSeek 官方 12/14 |
+| DeepSeek V4.1-Flash-1214 | Terminal-Bench 4.1 **61.1** / Terminal-Bench Science 0.1 46.5 / SWE-sweep 13.1 / OSWorld V2.1 83.3* / THU-ResearchMath 65.7 | DeepSeek 官方 12/14（*无网 82 题子集） |
 | DeepSeek V4-Pro | Terminal-Bench 2.1 87.9 / DeepSWE 62.7 / HLE 42.7（带工具 60.0） | DeepSeek 官方 8/13 |
 | GLM-5.3-Flash | AA 综合智能 57 / DeepSWE v1.1 63.4 / AutomationBench 48.8 | 智谱官方 + Artificial Analysis |
 | Claude Opus 4.8 | AA 综合智能 ≈57（与 GLM-5.3-Flash 同分水平） | Artificial Analysis |
@@ -305,14 +306,14 @@ categories: ai
 | 输出 | — | 2.0 / 4.0 | 4.5 / 9.0 | **4.0 / 8.0** | -11.1% |
 | 月度成本（90% 命中负载*） | — | ≈7.5 | ≈14.9 | **≈11.5** | -22.8% |
 
-**12/14 更新 — DeepSeek-V4.1-Flash-1214：** 与**英伟达 + 华为昇腾 950DT 联合训练**；网页端 / App / API 同步，权重开源于 Hugging Face 与魔搭。规格与价格不变（1M 上下文 / 384K 最大输出 / 图像理解 / 兼容 OpenAI 与 Anthropic API；并发 2500，为 Pro 的 5 倍）。
+**12/14 更新 — DeepSeek-V4.1-Flash-1214：** 官方称 V4.1 Flash 通过**英伟达 GPU 与昇腾 950DT 联合训练**迭代至 1214 版，网页端 / App / API 同步；**API 调用方式与价格不变，仍用 `deepseek-flash` 即可访问最新模型**（据爱范儿，权重开源于 Hugging Face 与魔搭）。规格沿用 V4.1-Flash（1M 上下文 / 384K 最大输出 / 图像理解；兼容 OpenAI 与 Anthropic API；并发 2500，为 Pro 的 5 倍）。
 
-- **能力：** Terminal-Bench 4.1 38.9% → **61.1%**（仅比 GPT-6.2 Sol 低 0.4 个百分点）；SWE-sweep **13.1** 领跑（超 GPT-6.2 Sol / Claude Opus 5.5）；OSWorld V2.1 74.9 → **83.3**（仅次于 Claude Opus 5.5 的 87.2）；科学任务与研究级数学仍与海外顶尖有差距。
-- **效率：** 并行调用工具——DeepSWE v1.1 用 Low 推理约 14 分钟追平旧模型 Max 的 48 分钟（耗时 −70%）；Terminal-Bench 4.1 同为 Max 从 88 缩至 58 分钟。
-- **Computer Use Agent（CUA）：** 获授权后可打开软件、观察屏幕、模拟鼠标键盘并尽量后台完成；案例含比价加购、按简历投递、跨 Blender + Photoshop 建模出海报、给 PPT 换主题加动画。
-- **接入：** 除自有 DeepSeek Harness（DSH 0.3.0-rc2 在「插件 → 内置插件配置」开启「自动电脑操作」）外，Codex、Claude Code 也可经原生功能 / MCP 接入；macOS 需辅助功能 + 屏幕录制权限，支持 macOS 14+ / Windows 11 x64（暂不支持 WSL）；Codex 配置新版模型后调用 `@computer`。
-- **自我改进（RSI）与许愿式编程：** 强化算子编写、训练框架与基础设施开发（内部评测集 Internal-RSI-Infra-Bench、Internal-Ascend-Kernel-Bench）；许愿式编程可一次生成 Three.js + GLSL 金属鹈鹕、代码还原机械手解魔方、纯代码天坛与广州塔。
-- **昇腾生态：** 9/30 开源 TileLang / DeepGEMM / FlashMLA / DeepEP；12/1 开源生产级推理代码 DeepInfer，昇腾 950DT 承接 V4.1-Flash 线上流量（平均输入 ~9.8 万 Token：首字时延中位 277ms、输出 138 token/s）；MiniMax M4、Kimi K3.1 Pro、中国电信星辰 Xing4.1-Preview 等均已适配，昇腾已支撑 40+ 头部模型原生预训练。
+- **能力（官方，对比 1017 版）：** Terminal-Bench 4.1 **61.1**；Terminal-Bench Science 0.1 46.5；SWE-sweep **13.1**；OSWorld V2.1 **83.3***（*官方无网 82 题子集）；THU-ResearchMath 65.7（清华 65 题研究级数学私有集）。官方注明 coding agent 分数经 Claude Code 框架测得；爱范儿报道 Terminal-Bench 4.1 从 38.9 升至 61.1（仅比 GPT-6.2 Sol 低 0.4 个百分点）。
+- **效率：** 官方称总输出长度与前代相近，靠并行工具调用显著减少等待工具返回的次数与时间、缩短端到端耗时；爱范儿报道 DeepSWE v1.1 用 Low 推理约 14 分钟追平旧模型 Max 的 48 分钟（−70%），Terminal-Bench 4.1 同为 Max 从 88 缩至 58 分钟。
+- **Computer Use（CUA）：** 重点强化长程复杂任务的自主电脑操作——授权并给出明确指令后，可在后台操作电脑、读取屏幕信息并完成系列操作；可在 **DeepSeek Harness、Codex、Claude Code、OpenCode** 等框架调用，适配 **DSH CUA / Trycua / Codex CUA** 等后端组合（见官方「自动电脑操作」指南）。爱范儿案例含比价加购、按简历投递、跨 Blender + Photoshop 建模出海报、给 PPT 换主题加动画。
+- **配置：** DSH 0.3.0-rc2 在「插件 → 内置插件配置」开启「自动电脑操作」；macOS 需辅助功能 + 屏幕录制权限，支持 macOS 14+ / Windows 11 x64（暂不支持 WSL）；Codex 配置新版模型后调用 `@computer`（爱范儿）。
+- **项目构建与自我改进：** 官方称少量提示与素材从零构建完整项目的能力持续提升（含 3D 建模与视频动态场景重建），自我训练所需的算子编写、基础设施与框架设计也增强；爱范儿提到的内部评测集为 Internal-RSI-Infra-Bench、Internal-Ascend-Kernel-Bench，许愿式编程示例有 Three.js + GLSL 金属鹈鹕、机械手解魔方、纯代码天坛与广州塔。
+- **昇腾生态（爱范儿报道）：** 9/30 开源 TileLang / DeepGEMM / FlashMLA / DeepEP；12/1 开源生产级推理代码 DeepInfer，昇腾 950DT 承接 V4.1-Flash 线上流量（平均输入 ~9.8 万 Token：首字时延中位 277ms、输出 138 token/s）；MiniMax M4、Kimi K3.1 Pro、中国电信星辰 Xing4.1-Preview 等均已适配，昇腾已支撑 40+ 头部模型原生预训练。
 
 ### DeepSeek V4-Pro（旗舰推理档）
 
@@ -468,15 +469,18 @@ categories: ai
 | **2026-09-10** | **Flash 新价 12:00 生效 + V4.1-Flash 换代发布**（模型名 `deepseek-flash`、原生多模态）；V4-Pro 官宣 9/14 后继续服务 |
 | 2026-09-15 | 本文 v3.0 结构重组（横评排序、价格史分模型、时间线按日期） |
 | 2026-09-30 | DeepSeek 向昇腾开源 AI 基础设施（TileLang / DeepGEMM / FlashMLA / DeepEP） |
+| 2026-10-17 | DeepSeek-V4.1-Flash 升级 **1017 版**（Terminal-Bench 4.0 42.3 / DeepSWE v1.1 77.0 等，价格不变）；开放自研搜索 API |
+| 2026-11-13 | 开放「全家桶应用 API」：联网搜索、文件输入、阅读链接、语音与安全能力；Search / Fetch / OCR / ASR / TTS 可独立调用 |
 | 2026-12-01 | DeepSeek 开源生产级推理代码 DeepInfer；昇腾 950DT 承接 V4.1-Flash 线上流量 |
 | **2026-12-14** | **DeepSeek-V4.1-Flash-1214 发布**：英伟达 + 昇腾 950DT 联合训练，支持 CUA 电脑操作，价格不变 |
-| 2026-12-15 | 本文 v3.1 更新（补充 1214 版能力、昇腾生态与 CUA） |
+| 2026-12-15 | 本文 v3.2 更新（对照官方更新日志校准 1214 数据，补 10/17、11/13 节点） |
 
 ---
 
 ## 数据来源
 
-- DeepSeek 官方定价页（[api-docs.deepseek.com/quick_start/pricing](https://api-docs.deepseek.com/zh-cn/quick_start/pricing)）与官方更新日志（[api-docs.deepseek.com/zh-cn/updates](https://api-docs.deepseek.com/zh-cn/updates)，含 9/10 V4.1-Flash 发布公告）
+- DeepSeek 官方定价页（[api-docs.deepseek.com/quick_start/pricing](https://api-docs.deepseek.com/zh-cn/quick_start/pricing)）与官方更新日志（[api-docs.deepseek.com/zh-cn/updates](https://api-docs.deepseek.com/zh-cn/updates)，含 9/10、10/17、11/13、12/14 条目）
+- DeepSeek 官方「自动电脑操作」指南（[api-docs.deepseek.com/zh-cn/guides/computer_use](https://api-docs.deepseek.com/zh-cn/guides/computer_use/)）
 - DeepSeek 9/9 开放平台调价公告（界面新闻 / 澎湃 / 新浪报道）
 - 新浪财经、Reuters、Pandaily 报道
 - ofox.io、aireiter.com 逐档价格核对
