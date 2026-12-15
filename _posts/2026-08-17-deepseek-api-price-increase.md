@@ -8,11 +8,12 @@ categories: ai
 
 ## 版本与更新记录
 
+> **v3.1** · 2026-12-15（DeepSeek V4.1-Flash-1214 发布：昇腾 950DT 联合训练 + CUA 电脑操作；同价）
 > **v3.0** · 2026-09-15（结构重组：横评 → 价格史 → 购买 → 建议 → 选型 → 时间线）
 > **v2.2** · 2026-09-15（V4.1-Flash 换代发布；峰谷时段确认工作日）
 > **v2.1** · 2026-09-09（Flash 系列降价）· **v2.0** 2026-08-27（GLM-5.3-Flash 入局）· **初版** 2026-08-17
 
-2026 年 8 月 13 日 DeepSeek 官宣 API 调价、8 月 17 日零点生效；9 月 10 日 Flash 线降价并换代为 V4.1-Flash。本文把历次价格版本、模型横评、购买入口、选型建议一次讲清。
+2026 年 8 月 13 日 DeepSeek 官宣 API 调价、8 月 17 日零点生效；9 月 10 日 Flash 线降价并换代为 V4.1-Flash；12 月 14 日再发布 1214 版（昇腾 950DT 联合训练、支持电脑操作），价格不变。本文把历次价格版本、模型横评、购买入口、选型建议一次讲清。
 
 ---
 
@@ -49,7 +50,7 @@ categories: ai
 <td data-v="1.0" style="padding:8px 10px;border:1px solid #e0e0e0;">1.0 / 2.0</td>
 <td data-v="4.0" style="padding:8px 10px;border:1px solid #e0e0e0;">4.0 / 8.0</td>
 <td data-v="1000000" style="padding:8px 10px;border:1px solid #e0e0e0;">1M</td>
-<td style="padding:8px 10px;border:1px solid #e0e0e0;">原生视觉；2500 并发；9/10 换代同价</td>
+<td style="padding:8px 10px;border:1px solid #e0e0e0;">原生视觉；2500 并发；12/14 更新同价（昇腾联训 + CUA）</td>
 </tr>
 <tr>
 <td style="padding:8px 10px;border:1px solid #e0e0e0;border-left:6px solid #1f77b4;font-weight:bold;">DeepSeek V4-Pro</td>
@@ -187,6 +188,7 @@ categories: ai
 | 模型 | 关键能力指标 | 口径 |
 |---|---|---|
 | DeepSeek V4.1-Flash | Terminal-Bench 2.1 **90.6** / DeepSWE 74.2 / GPQA Diamond 90.9 | DeepSeek 官方 9/10 |
+| DeepSeek V4.1-Flash-1214 | Terminal-Bench 4.1 **61.1%**（38.9→61.1）/ SWE-sweep 13.1 / OSWorld V2.1 83.3 | DeepSeek 官方 12/14 |
 | DeepSeek V4-Pro | Terminal-Bench 2.1 87.9 / DeepSWE 62.7 / HLE 42.7（带工具 60.0） | DeepSeek 官方 8/13 |
 | GLM-5.3-Flash | AA 综合智能 57 / DeepSWE v1.1 63.4 / AutomationBench 48.8 | 智谱官方 + Artificial Analysis |
 | Claude Opus 4.8 | AA 综合智能 ≈57（与 GLM-5.3-Flash 同分水平） | Artificial Analysis |
@@ -292,7 +294,7 @@ categories: ai
 
 > 单位：元 / 百万 tokens，格式「空闲 / 高峰」（① 期无峰谷，为单一价；— = 未开放）。④ 期为 2026-09-10 起的现价。
 
-### DeepSeek V4.1-Flash（原 V4-Flash 线，9/10 换代同价）
+### DeepSeek V4.1-Flash（原 V4-Flash 线，9/10 换代同价；12/14 再更新同价）
 
 **模型特色：** 全新模型结构系列中的最小尺寸；**原生多模态视觉理解**（Pro 不支持）；1M 上下文 / 384K 最大输出 / 2500 并发；官方基准 Terminal-Bench 2.1 **90.6**、DeepSWE **74.2**、GPQA Diamond 90.9——同价位 Agent / 终端能力最强档。模型名建议用 `deepseek-flash`。
 
@@ -302,6 +304,15 @@ categories: ai
 | 输入（缓存未命中） | — | 1.0 / 2.0 | 1.5 / 3.0 | **1.0 / 2.0** | -33.3% |
 | 输出 | — | 2.0 / 4.0 | 4.5 / 9.0 | **4.0 / 8.0** | -11.1% |
 | 月度成本（90% 命中负载*） | — | ≈7.5 | ≈14.9 | **≈11.5** | -22.8% |
+
+**12/14 更新 — DeepSeek-V4.1-Flash-1214：** 与**英伟达 + 华为昇腾 950DT 联合训练**；网页端 / App / API 同步，权重开源于 Hugging Face 与魔搭。规格与价格不变（1M 上下文 / 384K 最大输出 / 图像理解 / 兼容 OpenAI 与 Anthropic API；并发 2500，为 Pro 的 5 倍）。
+
+- **能力：** Terminal-Bench 4.1 38.9% → **61.1%**（仅比 GPT-6.2 Sol 低 0.4 个百分点）；SWE-sweep **13.1** 领跑（超 GPT-6.2 Sol / Claude Opus 5.5）；OSWorld V2.1 74.9 → **83.3**（仅次于 Claude Opus 5.5 的 87.2）；科学任务与研究级数学仍与海外顶尖有差距。
+- **效率：** 并行调用工具——DeepSWE v1.1 用 Low 推理约 14 分钟追平旧模型 Max 的 48 分钟（耗时 −70%）；Terminal-Bench 4.1 同为 Max 从 88 缩至 58 分钟。
+- **Computer Use Agent（CUA）：** 获授权后可打开软件、观察屏幕、模拟鼠标键盘并尽量后台完成；案例含比价加购、按简历投递、跨 Blender + Photoshop 建模出海报、给 PPT 换主题加动画。
+- **接入：** 除自有 DeepSeek Harness（DSH 0.3.0-rc2 在「插件 → 内置插件配置」开启「自动电脑操作」）外，Codex、Claude Code 也可经原生功能 / MCP 接入；macOS 需辅助功能 + 屏幕录制权限，支持 macOS 14+ / Windows 11 x64（暂不支持 WSL）；Codex 配置新版模型后调用 `@computer`。
+- **自我改进（RSI）与许愿式编程：** 强化算子编写、训练框架与基础设施开发（内部评测集 Internal-RSI-Infra-Bench、Internal-Ascend-Kernel-Bench）；许愿式编程可一次生成 Three.js + GLSL 金属鹈鹕、代码还原机械手解魔方、纯代码天坛与广州塔。
+- **昇腾生态：** 9/30 开源 TileLang / DeepGEMM / FlashMLA / DeepEP；12/1 开源生产级推理代码 DeepInfer，昇腾 950DT 承接 V4.1-Flash 线上流量（平均输入 ~9.8 万 Token：首字时延中位 277ms、输出 138 token/s）；MiniMax M4、Kimi K3.1 Pro、中国电信星辰 Xing4.1-Preview 等均已适配，昇腾已支撑 40+ 头部模型原生预训练。
 
 ### DeepSeek V4-Pro（旗舰推理档）
 
@@ -360,6 +371,7 @@ categories: ai
 4. **多模态任务**：走 V4.1-Flash（官方 API，`deepseek-flash`）或 GLM-5.3-Flash（可自托管、开源）。
 5. **迁移提示**：旧模型名 `deepseek-v4-flash` / `deepseek-v4-flash-vision-exp` 已下线但自动路由到 V4.1-Flash，建议尽快改为 `deepseek-flash`。
 6. **美区团队占时区便宜，欧区上午撞高峰**：美国（东西岸）整个工作时段都落在空闲区；欧洲团队上午正好是高峰，批量任务应挪到下午或晚上。
+7. **需要操作电脑的 Agent 任务**：V4.1-Flash-1214 已支持 CUA（macOS 14+ / Windows 11 x64，需授权辅助功能 + 屏幕录制）；DSH 0.3.0-rc2 开「自动电脑操作」或 Codex 用 `@computer`，价格仍按现价计。
 
 **海外团队高峰时段速查（2026 年夏令时）：**
 
@@ -413,7 +425,7 @@ categories: ai
 <td style="padding:8px 12px;border:1px solid #e0e0e0;border-left:6px solid #9467bd;font-weight:bold;">视觉/多模态<br><span style="font-weight:normal;color:#888;font-size:12px;">看图、界面操作</span></td>
 <td style="padding:8px 12px;border:1px solid #e0e0e0;"><b>V4.1-Flash（官方）/ GLM-5.3-Flash（自托管）</b></td>
 <td style="padding:8px 12px;border:1px solid #e0e0e0;">4 元 / ≈3.5 元</td>
-<td style="padding:8px 12px;border:1px solid #e0e0e0;">两者均原生多模态；GLM 支持 MIT 开源自部署</td>
+<td style="padding:8px 12px;border:1px solid #e0e0e0;">两者均原生多模态；12/14 起 Flash 支持授权后电脑操作（CUA）；GLM 支持 MIT 开源自部署</td>
 </tr>
 <tr>
 <td style="padding:8px 12px;border:1px solid #e0e0e0;border-left:6px solid #ff9f43;font-weight:bold;">复杂推理/长文档<br><span style="font-weight:normal;color:#888;font-size:12px;">分析、总结、结构化</span></td>
@@ -455,6 +467,10 @@ categories: ai
 | 2026-09-09 | DeepSeek 公告 Flash 系列降价（最高降幅 60%） |
 | **2026-09-10** | **Flash 新价 12:00 生效 + V4.1-Flash 换代发布**（模型名 `deepseek-flash`、原生多模态）；V4-Pro 官宣 9/14 后继续服务 |
 | 2026-09-15 | 本文 v3.0 结构重组（横评排序、价格史分模型、时间线按日期） |
+| 2026-09-30 | DeepSeek 向昇腾开源 AI 基础设施（TileLang / DeepGEMM / FlashMLA / DeepEP） |
+| 2026-12-01 | DeepSeek 开源生产级推理代码 DeepInfer；昇腾 950DT 承接 V4.1-Flash 线上流量 |
+| **2026-12-14** | **DeepSeek-V4.1-Flash-1214 发布**：英伟达 + 昇腾 950DT 联合训练，支持 CUA 电脑操作，价格不变 |
+| 2026-12-15 | 本文 v3.1 更新（补充 1214 版能力、昇腾生态与 CUA） |
 
 ---
 
@@ -468,3 +484,5 @@ categories: ai
 - Hugging Face：huggingface.co/zai-org/GLM-5.3-Flash（MIT License）
 - Artificial Analysis 综合智能指数
 - 微信公众号文章《GLM-5.3 Flash 来了！比 DeepSeek 更强、更便宜》（8/27 阅读，含官方口径与 benchmark 数据）
+- 微信公众号「爱范儿」《实测 DeepSeek 大更新：华为昇腾联调，「大肥鱼」也能控电脑》（2026-12-15）
+- DeepSeek 官方更新日志 12/14 条与 Hugging Face 权重页 huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214
