@@ -68,6 +68,16 @@ p, li { color: var(--muted); }
 p { margin: 8px 0; }
 ul, ol { padding-inline-start: 22px; margin: 10px 0; }
 li { margin: 6px 0; }
+.code {
+  margin: 14px 0; padding: 14px 16px; border-radius: 12px;
+  background: var(--accent-soft); color: var(--text);
+  border: 1px solid var(--line);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 13px; line-height: 1.55;
+  overflow-x: auto; white-space: pre-wrap; word-break: break-word;
+  text-align: left;
+}
+.code code { font: inherit; }
 .lead { color: var(--muted); font-size: clamp(16px, 2.2vw, 19px); max-width: 62ch; }
 .links { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 22px; }
 .pill {

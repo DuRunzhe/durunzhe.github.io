@@ -25,6 +25,17 @@
         <li data-i18n="req2">Bluetooth mode: a computer supporting standard Bluetooth HID (verified with macOS).</li>
         <li data-i18n="req3">Wi-Fi mode: TouchMouse Agent on a Mac and both devices on the same local network.</li>
       </ul>
+      <h2 id="agent-install" data-i18n="agentTitle">Install the desktop Agent (Wi-Fi mode)</h2>
+      <p data-i18n="agentIntro">Wi-Fi mode requires TouchMouse Agent on the computer. macOS and Linux are supported; Windows is not supported yet—use Bluetooth direct instead.</p>
+      <pre class="code" dir="ltr"><code>curl -fsSL https://raw.githubusercontent.com/DuRunzhe/touchmouse-agent/main/scripts/install.sh | sh</code></pre>
+      <p data-i18n="agentHint">Copy this command into Terminal on your computer and run it. On macOS it installs TouchMouse.app as well as the command-line Agent; on Linux it installs the Agent and tray.</p>
+      <ol>
+        <li data-i18n="agent1">Open Terminal on your computer, paste the command and run it.</li>
+        <li data-i18n="agent2">Launch TouchMouse (macOS menu bar app or Linux tray) and grant Accessibility on macOS when prompted.</li>
+        <li data-i18n="agent3">When the computer shows a QR code and 6-digit pairing code, open the Wi-Fi section in PhoneTouchMouse, select the computer and enter the code.</li>
+      </ol>
+      <p><a href="https://github.com/DuRunzhe/touchmouse-agent" data-i18n="agentRepo">Install notes and source on GitHub →</a></p>
+      <p class="notice" data-i18n="agentNotice">App version 1.0.1 and later include this guide in the Wi-Fi section and in User Agreement.</p>
       <h2 data-i18n="btTitle">Bluetooth setup</h2>
       <ol>
         <li data-i18n="bt1">Open PhoneTouchMouse and keep it in the foreground.</li>
