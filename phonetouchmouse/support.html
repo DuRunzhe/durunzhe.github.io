@@ -22,8 +22,9 @@
       <h2 data-i18n="reqTitle">Requirements</h2>
       <ul>
         <li data-i18n="req1">iPhone or iPad with iOS 15 or later.</li>
-        <li data-i18n="req2">Bluetooth mode: a computer supporting standard Bluetooth HID (verified with macOS).</li>
-        <li data-i18n="req3">Wi-Fi mode: TouchMouse Agent on a Mac and both devices on the same local network.</li>
+        <li data-i18n="req2">Bluetooth mode: a device supporting standard Bluetooth HID (verified with macOS and Android TV).</li>
+        <li data-i18n="req3">Wi-Fi mode: TouchMouse Agent on a Mac or Linux computer and both devices on the same local network.</li>
+        <li data-i18n="req4">Android TV / TV box: a model supporting standard Bluetooth HID (verified with Xiaomi TV S85, Android 14).</li>
       </ul>
       <h2 id="agent-install" data-i18n="agentTitle">Install the desktop Agent (Wi-Fi mode)</h2>
       <p data-i18n="agentIntro">Wi-Fi mode requires TouchMouse Agent on the computer. macOS and Linux are supported; Windows is not supported yet—use Bluetooth direct instead.</p>
@@ -36,16 +37,24 @@
       </ol>
       <p><a href="https://github.com/DuRunzhe/touchmouse-agent" data-i18n="agentRepo">Install notes and source on GitHub →</a></p>
       <p class="notice" data-i18n="agentNotice">App version 1.0.1 and later include this guide in the Wi-Fi section and in User Agreement.</p>
-      <h2 data-i18n="btTitle">Bluetooth setup</h2>
+      <h2 data-i18n="btTitle">Mac Bluetooth setup</h2>
       <ol>
         <li data-i18n="bt1">Open PhoneTouchMouse and keep it in the foreground.</li>
         <li data-i18n="bt2">In macOS System Settings → Bluetooth, pair “TMouse”.</li>
         <li data-i18n="bt3">Move a finger on the trackpad, tap to click, or use the on-screen keyboard.</li>
       </ol>
       <p data-i18n="btFix">If the Mac cannot find the iPhone: move them closer, toggle iPhone Bluetooth, disconnect and start advertising again in the app, and make sure no other computer is using the HID connection.</p>
+      <h2 data-i18n="tvTitle">Android TV / TV box setup</h2>
+      <ol>
+        <li data-i18n="tv1">Open PhoneTouchMouse and keep it in the foreground.</li>
+        <li data-i18n="tv2">On the Android TV, open Settings → Bluetooth (or Remotes &amp; accessories) and select “TMouse” or your iPhone’s name.</li>
+        <li data-i18n="tv3">Use the touchpad and keyboard. The Back, Home and Menu buttons at the bottom send standard HID keys; no app is needed on the TV.</li>
+        <li data-i18n="tv4">If pairing fails: unpair “TMouse” on the TV and pair again; keep the app in the foreground while pairing.</li>
+      </ol>
+      <p data-i18n="tvNote">Back and Home were verified on a Xiaomi TV S85 (Android 14). Menu behavior depends on the TV maker’s key layout; some brands may need the old device forgotten and re-paired. Android TV uses Bluetooth direct; Wi-Fi mode (TouchMouse Agent) is for Mac and Linux computers.</p>
       <h2 data-i18n="wifiTitle">Wi-Fi setup</h2>
       <ol>
-        <li data-i18n="wifi1">Run TouchMouse Agent on the Mac.</li>
+        <li data-i18n="wifi1">Start TouchMouse Agent on your Mac or Linux computer (see the install section above).</li>
         <li data-i18n="wifi2">Connect the iPhone and Mac to the same Wi-Fi.</li>
         <li data-i18n="wifi3">Tap scan in the app’s Wi-Fi section and allow Local Network access.</li>
         <li data-i18n="wifi4">Select the computer and connect.</li>
