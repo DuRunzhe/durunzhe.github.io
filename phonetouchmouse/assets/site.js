@@ -8,13 +8,43 @@
     ['es', 'Español'],
     ['ar', 'العربية'],
   ];
+  // The 13 extra languages are available on the Privacy Policy page only.
+  const EXTRA_LANGS = [
+    ['de', 'Deutsch'],
+    ['it', 'Italiano'],
+    ['pt', 'Português'],
+    ['ru', 'Русский'],
+    ['ja', '日本語'],
+    ['ko', '한국어'],
+    ['hi', 'हिन्दी'],
+    ['id', 'Bahasa Indonesia'],
+    ['tr', 'Türkçe'],
+    ['vi', 'Tiếng Việt'],
+    ['th', 'ไทย'],
+    ['nl', 'Nederlands'],
+    ['pl', 'Polski'],
+  ];
+  const EXTRA_CODES = new Set(EXTRA_LANGS.map(([code]) => code));
   const NAV = {
     en: { privacy: 'Privacy Policy', support: 'Support' },
     'zh-Hans': { privacy: '隐私政策', support: '支持' },
     'zh-Hant': { privacy: '隱私政策', support: '支援' },
     fr: { privacy: 'Confidentialité', support: 'Assistance' },
     es: { privacy: 'Privacidad', support: 'Soporte' },
-    ar: { privacy: 'سياسة الخصوصية', support: 'الدعم' }
+    ar: { privacy: 'سياسة الخصوصية', support: 'الدعم' },
+    de: { privacy: 'Datenschutzrichtlinie', support: 'Unterstützung' },
+    it: { privacy: 'Informativa sulla privacy', support: 'Supporto' },
+    pt: { privacy: 'política de Privacidade', support: 'Suporte' },
+    ru: { privacy: 'политика конфиденциальности', support: 'Поддержка' },
+    ja: { privacy: 'プライバシーポリシー', support: 'サポート' },
+    ko: { privacy: '개인 정보 보호 정책', support: '지원' },
+    hi: { privacy: 'गोपनीयता नीति', support: 'समर्थन' },
+    id: { privacy: 'Kebijakan Privasi', support: 'Dukungan' },
+    tr: { privacy: 'Gizlilik Politikası', support: 'Destek' },
+    vi: { privacy: 'Chính sách bảo mật', support: 'Hỗ trợ' },
+    th: { privacy: 'นโยบายความเป็นส่วนตัว', support: 'สนับสนุน' },
+    nl: { privacy: 'Privacybeleid', support: 'Ondersteuning' },
+    pl: { privacy: 'Polityka prywatności', support: 'Wsparcie' },
   };
   const T = {
     home: {
@@ -241,7 +271,358 @@
         h10: '10. التواصل',
         p10: 'لأسئلة الخصوصية: Runzhe Du، durunzhe666@gmail.com.',
         back: '← العودة إلى PhoneTouchMouse'
-      }
+      },
+      de: {
+        title: 'PhoneTouchMouse Datenschutzrichtlinie',
+        heading: 'PhoneTouchMouse Datenschutzrichtlinie',
+        updated: 'Datum des Inkrafttretens: 27. Dezember 2026',
+        intro: 'PhoneTouchMouse (die „App“) wird von Runzhe Du („wir“) bereitgestellt. Diese Richtlinie erläutert, wie die App mit Informationen umgeht.',
+        h1: '1. Wir erheben keine personenbezogenen Daten',
+        p1: 'Die App erfordert kein Konto und enthält keine Analyse-, Werbe- oder Tracking-SDKs. Wir laden keine Berührungen, Tastenanschläge, Kopplungsdaten oder Nutzungshistorien auf unsere Server hoch.',
+        h2: '2. Bluetooth',
+        p2: 'Die App verwendet Bluetooth, um als Standard-Bluetooth-HID-Maus und -Tastatur zu fungieren. Die Verbindung wird direkt zwischen Ihrem Gerät und einem Computer in der Nähe hergestellt. Wir empfangen oder speichern die über Bluetooth gesendeten Eingaben nicht.',
+        h3: '3. Lokales Netzwerk',
+        p3: 'Der Wi-Fi-Modus erkennt und stellt eine Verbindung zu einem Computer her, auf dem der TouchMouse-Agent im selben lokalen Netzwerk ausgeführt wird. Es wird nur verwendet, wenn Sie aktiv scannen oder eine Verbindung herstellen. Adressen, Ports und Token werden nur auf Ihrem Gerät gespeichert. Wenn Sie einen Computer auswählen, werden ein Gerätename und Verbindungsdetails direkt an diesen Computer gesendet. Wir betreiben kein Relais und erhalten diese Informationen nicht.',
+        h4: '4. Kamera',
+        p4: 'Die Kamera dient lediglich zum Scannen eines vom Computer generierten Pairing-QR-Codes. Der QR-Code wird auf dem Gerät verarbeitet; Es wird kein Foto gespeichert oder hochgeladen.',
+        h5: '5. Lokaler Speicher',
+        p5: 'Die App speichert möglicherweise den Verbindungsverlauf, Gerätedetails, Pairing-Tokens, Trackpad-/Tastatureinstellungen, Design- und Spracheinstellungen auf Ihrem Gerät. Diese Informationen werden nicht auf unsere Server hochgeladen. Durch das Löschen der App wird diese vom Gerät entfernt.',
+        h6: '6. Dritte',
+        p6: 'Käufe und Rückerstattungen im App Store werden von Apple gemäß der Datenschutzrichtlinie von Apple abgewickelt. Die App enthält keine Werbung, Analysen oder Datenbroker-SDKs von Drittanbietern.',
+        h7: '7. Kinder',
+        p7: 'Die App erfasst keine personenbezogenen Daten von Kindern und richtet sich nicht zur Datenerfassung an Kinder.',
+        h8: '8. Richtlinienaktualisierungen',
+        p8: 'Wenn zukünftige Funktionen den Umgang mit Daten ändern, werden wir diese Richtlinie und die Datenschutzhinweise im App Store aktualisieren.',
+        h9: '9. Rückmeldung',
+        p9: 'Wenn Sie sich für die Verwendung des optionalen In-App-Feedback-Formulars entscheiden, senden wir Ihren Feedback-Inhalt, alle von Ihnen angegebenen Kontaktdaten (E-Mail, Telefon oder Messaging-ID), die von Ihnen angehängten Screenshots sowie App-, Betriebssystem-, Gebietsschema- und Versionsinformationen an unseren Feedback-Service unter feedback.autobedone.com (auf dem chinesischen Festland). Wir verwenden diese Informationen nur, um Ihr Feedback zu bearbeiten, Ihnen zu antworten und die App zu verbessern; Wir verwenden es nicht für Werbung oder Tracking. Bitte fügen Sie keine unnötigen sensiblen Informationen hinzu und schwärzen Sie sensible Teile von Screenshots. Das Feedback wird nur so lange gespeichert, wie es für diese Zwecke erforderlich ist. Sie können die Löschung per E-Mail an durunzhe666@gmail.com beantragen.',
+        h10: '10. Kontakt',
+        p10: 'Bei Fragen zum Datenschutz wenden Sie sich an Runzhe Du unter durunzhe666@gmail.com.',
+        back: '← Zurück'
+      },
+      it: {
+        title: 'Informativa sulla privacy di PhoneTouchMouse',
+        heading: 'Informativa sulla privacy di PhoneTouchMouse',
+        updated: 'Data di entrata in vigore: 27 dicembre 2026',
+        intro: 'PhoneTouchMouse (l\'"App") è fornito da Runzhe Du ("noi"). Questa politica spiega come l\'App gestisce le informazioni.',
+        h1: '1. Non raccogliamo dati personali',
+        p1: 'L\'App non richiede un account e non contiene analisi, pubblicità o SDK di monitoraggio. Non carichiamo tocchi, sequenze di tasti, dati di accoppiamento o cronologia di utilizzo sui nostri server.',
+        h2: '2. Bluetooth',
+        p2: 'L\'app utilizza il Bluetooth per agire come un mouse e una tastiera HID Bluetooth standard. La connessione viene stabilita direttamente tra il tuo dispositivo e un computer vicino. Non riceviamo né memorizziamo l\'input inviato tramite Bluetooth.',
+        h3: '3. Rete locale',
+        p3: 'La modalità Wi-Fi rileva e si connette a un computer che esegue l\'agente TouchMouse sulla stessa rete locale. Viene utilizzato solo durante la scansione o la connessione attiva. Indirizzi, porte e token vengono memorizzati solo sul tuo dispositivo. Quando scegli un computer, il nome del dispositivo e i dettagli della connessione vengono inviati direttamente a quel computer; non gestiamo un relè né riceviamo queste informazioni.',
+        h4: '4. Fotocamera',
+        p4: 'La fotocamera viene utilizzata solo per scansionare un codice QR di accoppiamento generato dal computer. Il codice QR viene elaborato sul dispositivo; nessuna foto viene salvata o caricata.',
+        h5: '5. Archiviazione locale',
+        p5: 'L\'App può memorizzare la cronologia delle connessioni, i dettagli del dispositivo, i token di accoppiamento, le impostazioni del trackpad/tastiera, le preferenze di tema e lingua sul tuo dispositivo. Queste informazioni non vengono caricate sui nostri server. L\'eliminazione dell\'app la rimuove dal dispositivo.',
+        h6: '6. Terze parti',
+        p6: 'Gli acquisti e i rimborsi sull\'App Store sono gestiti da Apple in base all\'informativa sulla privacy di Apple. L\'App non include pubblicità, analisi o SDK di broker di dati di terze parti.',
+        h7: '7. Bambini',
+        p7: 'L\'App non raccoglie informazioni personali dai bambini e non è rivolta ai bambini per la raccolta dei dati.',
+        h8: '8. Aggiornamenti politici',
+        p8: 'Se le funzionalità future modificheranno la modalità di gestione dei dati, aggiorneremo questa politica e l\'informativa sulla privacy dell\'App Store.',
+        h9: '9. Feedback',
+        p9: 'Se scegli di utilizzare il modulo di feedback in-app opzionale, inviamo il contenuto del tuo feedback, tutti i dettagli di contatto forniti (e-mail, numero di telefono o ID di messaggistica), gli screenshot che alleghi e le informazioni su app, sistema operativo, impostazioni locali e versione al nostro servizio di feedback all\'indirizzo feedback.autobedone.com (situato nella Cina continentale). Utilizziamo queste informazioni solo per gestire il tuo feedback, risponderti e migliorare l\'App; non lo usiamo per pubblicità o tracciamento. Si prega di non includere informazioni sensibili non necessarie e di oscurare parti sensibili degli screenshot. Il feedback viene conservato solo per il tempo necessario a questi scopi. È possibile richiedere la cancellazione inviando un\'e-mail a durunzhe666@gmail.com.',
+        h10: '10. Contatto',
+        p10: 'Per domande sulla privacy, contattare Runzhe Du all\'indirizzo durunzhe666@gmail.com.',
+        back: '← Indietro'
+      },
+      pt: {
+        title: 'Política de privacidade do PhoneTouchMouse',
+        heading: 'Política de privacidade do PhoneTouchMouse',
+        updated: 'Data de vigência: 27 de dezembro de 2026',
+        intro: 'PhoneTouchMouse (o “Aplicativo”) é fornecido por Runzhe Du (“nós”). Esta política explica como o App trata as informações.',
+        h1: '1. Não coletamos dados pessoais',
+        p1: 'O aplicativo não requer uma conta e não contém SDKs de análise, publicidade ou rastreamento. Não carregamos toques, pressionamentos de teclas, dados de emparelhamento ou histórico de uso em nossos servidores.',
+        h2: '2. Bluetooth',
+        p2: 'O aplicativo usa Bluetooth para funcionar como um mouse e teclado Bluetooth HID padrão. A conexão é estabelecida diretamente entre o seu dispositivo e um computador próximo. Não recebemos nem armazenamos a entrada enviada por Bluetooth.',
+        h3: '3. Rede local',
+        p3: 'O modo Wi-Fi descobre e se conecta a um computador executando o Agente TouchMouse na mesma rede local. Ele é usado somente quando você verifica ou se conecta ativamente. Endereços, portas e tokens são armazenados apenas no seu dispositivo. Quando você escolhe um computador, o nome do dispositivo e os detalhes da conexão são enviados diretamente para esse computador; não operamos um relé nem recebemos essas informações.',
+        h4: '4. Câmera',
+        p4: 'A câmera é usada apenas para escanear um código QR de emparelhamento gerado pelo computador. O código QR é processado no dispositivo; nenhuma foto é salva ou carregada.',
+        h5: '5. Armazenamento local',
+        p5: 'O aplicativo pode armazenar histórico de conexão, detalhes do dispositivo, tokens de emparelhamento, configurações de trackpad/teclado, preferências de tema e idioma em seu dispositivo. Esta informação não é carregada em nossos servidores. Excluir o aplicativo o remove do dispositivo.',
+        h6: '6. Terceiros',
+        p6: 'As compras e reembolsos na App Store são administrados pela Apple de acordo com a política de privacidade da Apple. O aplicativo não inclui publicidade de terceiros, análises ou SDKs de corretores de dados.',
+        h7: '7. Crianças',
+        p7: 'O App não coleta informações pessoais de crianças e não é direcionado a crianças para coleta de dados.',
+        h8: '8. Atualizações de políticas',
+        p8: 'Se recursos futuros alterarem a forma como os dados são tratados, atualizaremos esta política e a divulgação de privacidade da App Store.',
+        h9: '9. Comentários',
+        p9: 'Se você optar por usar o formulário de feedback opcional no aplicativo, enviaremos seu conteúdo de feedback, quaisquer detalhes de contato que você fornecer (e-mail, telefone ou ID de mensagem), as capturas de tela anexadas e informações sobre aplicativo, sistema operacional, localidade e versão para nosso serviço de feedback em feedback.autobedone.com (localizado na China continental). Usamos essas informações apenas para lidar com seus comentários, responder e melhorar o Aplicativo; não o usamos para publicidade ou rastreamento. Não inclua informações confidenciais desnecessárias e edite partes confidenciais das capturas de tela. O feedback é retido apenas pelo tempo necessário para esses fins. Você pode solicitar a exclusão enviando um e-mail para durunzhe666@gmail.com.',
+        h10: '10. Contato',
+        p10: 'Para questões de privacidade, entre em contato com Runzhe Du em durunzhe666@gmail.com.',
+        back: '← Voltar'
+      },
+      ru: {
+        title: 'Политика конфиденциальности PhoneTouchMouse',
+        heading: 'Политика конфиденциальности PhoneTouchMouse',
+        updated: 'Дата вступления в силу: 27 декабря 2026 г.',
+        intro: 'PhoneTouchMouse («Приложение») предоставляется Runzhe Du («мы»). Эта политика объясняет, как Приложение обрабатывает информацию.',
+        h1: '1. Мы не собираем персональные данные',
+        p1: 'Приложение не требует учетной записи и не содержит SDK для аналитики, рекламы или отслеживания. Мы не загружаем на наши серверы касания, нажатия клавиш, данные сопряжения или историю использования.',
+        h2: '2. Bluetooth',
+        p2: 'Приложение использует Bluetooth в качестве стандартной мыши и клавиатуры Bluetooth HID. Соединение устанавливается напрямую между вашим устройством и ближайшим компьютером. Мы не получаем и не сохраняем данные, отправленные через Bluetooth.',
+        h3: '3. Локальная сеть',
+        p3: 'Режим Wi-Fi обнаруживает компьютер, на котором работает агент TouchMouse, в той же локальной сети и подключается к нему. Он используется только при активном сканировании или подключении. Адреса, порты и токены хранятся только на вашем устройстве. Когда вы выбираете компьютер, имя устройства и сведения о подключении отправляются непосредственно на этот компьютер; мы не управляем реле и не получаем эту информацию.',
+        h4: '4. Камера',
+        p4: 'Камера используется только для сканирования QR-кода сопряжения, сгенерированного компьютером. QR-код обрабатывается на устройстве; ни одна фотография не сохраняется и не загружается.',
+        h5: '5. Локальное хранилище',
+        p5: 'Приложение может хранить историю подключений, сведения об устройстве, токены сопряжения, настройки трекпада/клавиатуры, настройки темы и языка на вашем устройстве. Эта информация не загружается на наши серверы. Удаление приложения удаляет его с устройства.',
+        h6: '6. Третьи лица',
+        p6: 'Покупки и возврат средств в App Store обрабатываются Apple в соответствии с политикой конфиденциальности Apple. Приложение не включает в себя сторонние SDK для рекламы, аналитики или брокеров данных.',
+        h7: '7. Дети',
+        p7: 'Приложение не собирает личную информацию от детей и не предназначено для сбора данных детьми.',
+        h8: '8. Обновления политики',
+        p8: 'Если будущие функции изменят способ обработки данных, мы обновим эту политику и раскрытие конфиденциальности в App Store.',
+        h9: '9. Обратная связь',
+        p9: 'Если вы решите использовать дополнительную форму обратной связи в приложении, мы отправим содержание вашего отзыва, все предоставленные вами контактные данные (адрес электронной почты, номер телефона или идентификатор обмена сообщениями), прикрепленные вами снимки экрана, а также информацию о приложении, операционной системе, локали и версии в нашу службу обратной связи по адресу Feedback.autobedone.com (расположенную в материковом Китае). Мы используем эту информацию только для обработки ваших отзывов, ответа вам и улучшения приложения; мы не используем его для рекламы или отслеживания. Пожалуйста, не включайте ненужную конфиденциальную информацию и не редактируйте конфиденциальные части снимков экрана. Обратная связь сохраняется только до тех пор, пока это необходимо для этих целей. Вы можете запросить удаление, отправив электронное письмо durunzhe666@gmail.com.',
+        h10: '10. Контакт',
+        p10: 'По вопросам конфиденциальности обращайтесь к Рунже Ду по адресу durunzhe666@gmail.com.',
+        back: '← Назад'
+      },
+      ja: {
+        title: 'PhoneTouchMouse プライバシー ポリシー',
+        heading: 'PhoneTouchMouse プライバシー ポリシー',
+        updated: '発効日：2026年12月27日',
+        intro: 'PhoneTouchMouse (「アプリ」) は Runzhe Du (「当社」) によって提供されます。このポリシーでは、アプリが情報を処理する方法について説明します。',
+        h1: '1. 当社は個人情報を収集しません',
+        p1: 'このアプリにはアカウントは必要なく、分析、広告、追跡 SDK は含まれていません。タッチ、キーストローク、ペアリング データ、使用履歴をサーバーにアップロードすることはありません。',
+        h2: '2.ブルートゥース',
+        p2: 'このアプリは Bluetooth を使用して、標準の Bluetooth HID マウスおよびキーボードとして機能します。接続は、デバイスと近くのコンピューターの間で直接確立されます。 Bluetooth 経由で送信された入力を受信したり保存したりすることはありません。',
+        h3: '3. ローカルネットワーク',
+        p3: 'Wi-Fi モードは、同じローカル ネットワーク上で TouchMouse エージェントを実行しているコンピュータを検出して接続します。これは、アクティブにスキャンまたは接続する場合にのみ使用されます。アドレス、ポート、トークンはデバイスにのみ保存されます。コンピュータを選択すると、デバイス名と接続の詳細がそのコンピュータに直接送信されます。当社はリレーを操作したり、この情報を受信したりすることはありません。',
+        h4: '4. カメラ',
+        p4: 'カメラは、コンピューターによって生成されたペアリング QR コードをスキャンするためにのみ使用されます。 QR コードはデバイス上で処理されます。写真は保存またはアップロードされません。',
+        h5: '5. ローカルストレージ',
+        p5: 'アプリは、接続履歴、デバイスの詳細、ペアリング トークン、トラックパッド/キーボード設定、テーマおよび言語設定をデバイスに保存する場合があります。この情報は当社のサーバーにはアップロードされません。アプリを削除すると、デバイスから削除されます。',
+        h6: '6. 第三者',
+        p6: 'App Store での購入と払い戻しは、Apple のプライバシー ポリシーに基づいて Apple によって処理されます。このアプリには、サードパーティの広告、分析、またはデータ ブローカー SDK は含まれていません。',
+        h7: '7.子供たち',
+        p7: 'このアプリは子供から個人情報を収集せず、データ収集が子供に向けられたものでもありません。',
+        h8: '8. ポリシーの更新',
+        p8: '将来の機能でデータの処理方法が変更された場合は、このポリシーと App Store のプライバシー開示を更新します。',
+        h9: '9. フィードバック',
+        p9: 'オプションのアプリ内フィードバック フォームの使用を選択した場合、フィードバック コンテンツ、提供した連絡先詳細 (電子メール、電話番号、またはメッセージング ID)、添付したスクリーンショット、およびアプリ、OS、ロケール、バージョン情報が、フィードバック サービス (中国本土にあります) Facebook のフィードバック サービスに送信されます。当社はこの情報を、お客様からのフィードバックの処理、返信、およびアプリの改善のためにのみ使用します。広告や追跡には使用しません。不要な機密情報を含めたり、スクリーンショットの機密部分を編集したりしないでください。フィードバックは、これらの目的に必要な期間のみ保持されます。 durunzhe666@gmail.com に電子メールを送信して削除をリクエストできます。',
+        h10: '10. 連絡先',
+        p10: 'プライバシーに関する質問については、Runzhe Du (durunzhe666@gmail.com) までご連絡ください。',
+        back: '← 戻る'
+      },
+      ko: {
+        title: 'PhoneTouchMouse 개인 정보 보호 정책',
+        heading: 'PhoneTouchMouse 개인 정보 보호 정책',
+        updated: '시행일: 2026년 12월 27일',
+        intro: 'PhoneTouchMouse(이하 "앱")은 Runzhe Du("당사")에서 제공합니다. 이 정책은 앱이 정보를 처리하는 방법을 설명합니다.',
+        h1: '1. 당사는 개인정보를 수집하지 않습니다.',
+        p1: '앱에는 계정이 필요하지 않으며 분석, 광고 또는 추적 SDK가 포함되어 있지 않습니다. 우리는 터치, 키 입력, 페어링 데이터 또는 사용 기록을 서버에 업로드하지 않습니다.',
+        h2: '2. 블루투스',
+        p2: '이 앱은 Bluetooth를 사용하여 표준 Bluetooth HID 마우스 및 키보드 역할을 합니다. 장치와 근처 컴퓨터 사이에 직접 연결이 설정됩니다. 우리는 블루투스를 통해 전송된 입력을 수신하거나 저장하지 않습니다.',
+        h3: '3. 로컬 네트워크',
+        p3: 'Wi-Fi 모드는 동일한 로컬 네트워크에서 TouchMouse 에이전트를 실행하는 컴퓨터를 검색하고 연결합니다. 적극적으로 스캔하거나 연결하는 경우에만 사용됩니다. 주소, 포트 및 토큰은 귀하의 장치에만 저장됩니다. 컴퓨터를 선택하면 장치 이름과 연결 세부 정보가 해당 컴퓨터로 직접 전송됩니다. 우리는 릴레이를 운영하거나 이 정보를 수신하지 않습니다.',
+        h4: '4. 카메라',
+        p4: '카메라는 컴퓨터에서 생성된 페어링 QR 코드를 스캔하는 데에만 사용됩니다. QR 코드는 기기 내에서 처리됩니다. 사진이 저장되거나 업로드되지 않습니다.',
+        h5: '5. 로컬 저장소',
+        p5: '앱은 연결 기록, 장치 세부 정보, 페어링 토큰, 트랙패드/키보드 설정, 테마 및 언어 기본 설정을 장치에 저장할 수 있습니다. 이 정보는 당사 서버에 업로드되지 않습니다. 앱을 삭제하면 기기에서 제거됩니다.',
+        h6: '6. 제3자',
+        p6: 'App Store 구매 및 환불은 Apple의 개인 정보 보호 정책에 따라 Apple에서 처리됩니다. 앱에는 제3자 광고, 분석 또는 데이터 브로커 SDK가 포함되어 있지 않습니다.',
+        h7: '7. 어린이',
+        p7: '앱은 어린이로부터 개인 정보를 수집하지 않으며 데이터 수집을 위해 어린이를 대상으로 하지 않습니다.',
+        h8: '8. 정책 업데이트',
+        p8: '향후 기능으로 인해 데이터 처리 방식이 변경되면 이 정책과 App Store 개인 정보 공개가 업데이트됩니다.',
+        h9: '9. 피드백',
+        p9: '선택적 인앱 피드백 양식을 사용하기로 선택한 경우, 당사는 귀하의 피드백 콘텐츠, 귀하가 제공한 연락처 정보(이메일, 전화 또는 메시지 ID), 첨부한 스크린샷, 앱, OS, 로케일 및 버전 정보를 피드백 서비스(중국 본토에 위치)feedback.autobedone.com으로 보냅니다. 당사는 귀하의 피드백을 처리하고 귀하에게 응답하며 앱을 개선하는 목적으로만 이 정보를 사용합니다. 우리는 이를 광고나 추적에 사용하지 않습니다. 불필요한 민감한 정보를 포함하지 말고 스크린샷의 민감한 부분을 수정하지 마세요. 피드백은 이러한 목적에 필요한 기간 동안만 보관됩니다. durunzhe666@gmail.com로 이메일을 보내 삭제를 요청할 수 있습니다.',
+        h10: '10. 연락처',
+        p10: '개인정보 보호에 관한 질문은 Runzhe Du(durunzhe666@gmail.com)에게 문의하세요.',
+        back: '← 뒤로'
+      },
+      hi: {
+        title: 'PhoneTouchMouse गोपनीयता नीति',
+        heading: 'PhoneTouchMouse गोपनीयता नीति',
+        updated: 'प्रभावी तिथि: 27 दिसंबर, 2026',
+        intro: 'PhoneTouchMouse ("ऐप") रून्झे डु ("हम") द्वारा प्रदान किया गया है। यह नीति बताती है कि ऐप जानकारी को कैसे प्रबंधित करता है।',
+        h1: '1. हम व्यक्तिगत डेटा एकत्र नहीं करते हैं',
+        p1: 'ऐप को किसी खाते की आवश्यकता नहीं है और इसमें कोई विश्लेषण, विज्ञापन या ट्रैकिंग एसडीके शामिल नहीं है। हम अपने सर्वर पर टच, कीस्ट्रोक्स, पेयरिंग डेटा या उपयोग इतिहास अपलोड नहीं करते हैं।',
+        h2: '2. ब्लूटूथ',
+        p2: 'ऐप मानक ब्लूटूथ HID माउस और कीबोर्ड के रूप में कार्य करने के लिए ब्लूटूथ का उपयोग करता है। कनेक्शन सीधे आपके डिवाइस और पास के कंप्यूटर के बीच स्थापित हो जाता है। हम ब्लूटूथ पर भेजे गए इनपुट को प्राप्त या संग्रहीत नहीं करते हैं।',
+        h3: '3. स्थानीय नेटवर्क',
+        p3: 'वाई-फ़ाई मोड उसी स्थानीय नेटवर्क पर TouchMouse एजेंट चलाने वाले कंप्यूटर को खोजता है और उससे कनेक्ट होता है। इसका उपयोग केवल तभी किया जाता है जब आप सक्रिय रूप से स्कैन या कनेक्ट करते हैं। पते, पोर्ट और टोकन केवल आपके डिवाइस पर संग्रहीत हैं। जब आप कोई कंप्यूटर चुनते हैं, तो डिवाइस का नाम और कनेक्शन विवरण सीधे उस कंप्यूटर पर भेजे जाते हैं; हम कोई रिले संचालित नहीं करते हैं या यह जानकारी प्राप्त नहीं करते हैं।',
+        h4: '4. कैमरा',
+        p4: 'कैमरे का उपयोग केवल कंप्यूटर द्वारा उत्पन्न पेयरिंग क्यूआर कोड को स्कैन करने के लिए किया जाता है। क्यूआर कोड को डिवाइस पर संसाधित किया जाता है; कोई फ़ोटो सहेजा या अपलोड नहीं किया गया है.',
+        h5: '5. स्थानीय भंडारण',
+        p5: 'ऐप आपके डिवाइस पर कनेक्शन इतिहास, डिवाइस विवरण, पेयरिंग टोकन, ट्रैकपैड/कीबोर्ड सेटिंग्स, थीम और भाषा प्राथमिकताओं को संग्रहीत कर सकता है। यह जानकारी हमारे सर्वर पर अपलोड नहीं की गई है. ऐप को हटाने से यह डिवाइस से हट जाता है।',
+        h6: '6. तृतीय पक्ष',
+        p6: 'ऐप स्टोर की खरीदारी और रिफंड को ऐप्पल की गोपनीयता नीति के तहत ऐप्पल द्वारा नियंत्रित किया जाता है। ऐप में तृतीय-पक्ष विज्ञापन, विश्लेषण या डेटा-ब्रोकर एसडीके शामिल नहीं हैं।',
+        h7: '7. बच्चे',
+        p7: 'ऐप बच्चों से व्यक्तिगत जानकारी एकत्र नहीं करता है और डेटा संग्रह के लिए बच्चों पर केंद्रित नहीं है।',
+        h8: '8. नीति अद्यतन',
+        p8: 'यदि भविष्य की सुविधाओं में डेटा प्रबंधन के तरीके में बदलाव होता है, तो हम इस नीति और ऐप स्टोर गोपनीयता प्रकटीकरण को अपडेट करेंगे।',
+        h9: '9. प्रतिक्रिया',
+        p9: 'यदि आप वैकल्पिक इन-ऐप फीडबैक फॉर्म का उपयोग करना चुनते हैं, तो हम आपकी फीडबैक सामग्री, आपके द्वारा प्रदान किया गया कोई भी संपर्क विवरण (ईमेल, फोन या मैसेजिंग आईडी), आपके द्वारा संलग्न स्क्रीनशॉट, और ऐप, ओएस, लोकेल और संस्करण की जानकारी हमारी फीडबैक सेवा को फीडबैक.ऑटोबेडोन.कॉम (मुख्य भूमि चीन में स्थित) पर भेजते हैं। हम इस जानकारी का उपयोग केवल आपकी प्रतिक्रिया को संभालने, आपको जवाब देने और ऐप को बेहतर बनाने के लिए करते हैं; हम इसका उपयोग विज्ञापन या ट्रैकिंग के लिए नहीं करते हैं। कृपया अनावश्यक संवेदनशील जानकारी शामिल न करें और स्क्रीनशॉट के संवेदनशील हिस्सों को संपादित न करें। फीडबैक को केवल तब तक ही रखा जाता है जब तक इन उद्देश्यों के लिए आवश्यक हो। आप durunzhe666@gmail.com को ईमेल करके हटाने का अनुरोध कर सकते हैं।',
+        h10: '10. संपर्क करें',
+        p10: 'गोपनीयता संबंधी प्रश्नों के लिए, durunzhe666@gmail.com पर रुन्झे डू से संपर्क करें।',
+        back: '← वापस'
+      },
+      id: {
+        title: 'Kebijakan Privasi PhoneTouchMouse',
+        heading: 'Kebijakan Privasi PhoneTouchMouse',
+        updated: 'Tanggal efektif: 27 Desember 2026',
+        intro: 'PhoneTouchMouse (“Aplikasi”) disediakan oleh Runzhe Du (“kami”). Kebijakan ini menjelaskan cara Aplikasi menangani informasi.',
+        h1: '1. Kami tidak mengumpulkan data pribadi',
+        p1: 'Aplikasi ini tidak memerlukan akun dan tidak berisi SDK analisis, periklanan, atau pelacakan. Kami tidak mengunggah sentuhan, penekanan tombol, data pemasangan, atau riwayat penggunaan ke server kami.',
+        h2: '2.Bluetooth',
+        p2: 'Aplikasi ini menggunakan Bluetooth untuk bertindak sebagai mouse dan keyboard Bluetooth HID standar. Koneksi dibuat langsung antara perangkat Anda dan komputer terdekat. Kami tidak menerima atau menyimpan input yang dikirim melalui Bluetooth.',
+        h3: '3. Jaringan Lokal',
+        p3: 'Mode Wi-Fi menemukan dan menyambung ke komputer yang menjalankan Agen TouchMouse di jaringan lokal yang sama. Ini hanya digunakan ketika Anda aktif memindai atau terhubung. Alamat, port, dan token hanya disimpan di perangkat Anda. Saat Anda memilih komputer, nama perangkat dan detail koneksi dikirim langsung ke komputer tersebut; kami tidak mengoperasikan relai atau menerima informasi ini.',
+        h4: '4. Kamera',
+        p4: 'Kamera hanya digunakan untuk memindai kode QR berpasangan yang dihasilkan oleh komputer. Kode QR diproses di perangkat; tidak ada foto yang disimpan atau diunggah.',
+        h5: '5. Penyimpanan lokal',
+        p5: 'Aplikasi dapat menyimpan riwayat koneksi, detail perangkat, token pemasangan, pengaturan trackpad/keyboard, tema dan preferensi bahasa pada perangkat Anda. Informasi ini tidak diunggah ke server kami. Menghapus Aplikasi akan menghapusnya dari perangkat.',
+        h6: '6. Pihak ketiga',
+        p6: 'Pembelian dan pengembalian dana di App Store ditangani oleh Apple berdasarkan kebijakan privasi Apple. Aplikasi ini tidak menyertakan iklan pihak ketiga, analitik, atau SDK pialang data.',
+        h7: '7. Anak-anak',
+        p7: 'Aplikasi tidak mengumpulkan informasi pribadi dari anak-anak dan tidak ditujukan kepada anak-anak untuk pengumpulan data.',
+        h8: '8. Pembaruan kebijakan',
+        p8: 'Jika fitur di masa mendatang mengubah cara penanganan data, kami akan memperbarui kebijakan ini dan pengungkapan privasi App Store.',
+        h9: '9. Umpan balik',
+        p9: 'Jika Anda memilih untuk menggunakan formulir umpan balik dalam aplikasi opsional, kami mengirimkan konten umpan balik Anda, detail kontak apa pun yang Anda berikan (email, telepon, atau ID perpesanan), tangkapan layar yang Anda lampirkan, dan informasi aplikasi, OS, lokal, dan versi ke layanan umpan balik kami di feedback.autobedone.com (terletak di daratan Tiongkok). Kami menggunakan informasi ini hanya untuk menangani masukan Anda, merespons Anda, dan meningkatkan Aplikasi; kami tidak menggunakannya untuk iklan atau pelacakan. Harap jangan menyertakan informasi sensitif yang tidak perlu dan menyunting bagian sensitif dari tangkapan layar. Umpan balik hanya disimpan selama diperlukan untuk tujuan ini. Anda dapat meminta penghapusan dengan mengirim email ke durunzhe666@gmail.com.',
+        h10: '10. Kontak',
+        p10: 'Untuk pertanyaan privasi, hubungi Runzhe Du di durunzhe666@gmail.com.',
+        back: '← Kembali'
+      },
+      tr: {
+        title: 'PhoneTouchMouse Gizlilik Politikası',
+        heading: 'PhoneTouchMouse Gizlilik Politikası',
+        updated: 'Yürürlük tarihi: 27 Aralık 2026',
+        intro: 'PhoneTouchMouse ("Uygulama") Runzhe Du ("biz") tarafından sağlanmaktadır. Bu politika, Uygulamanın bilgileri nasıl işlediğini açıklamaktadır.',
+        h1: '1. Kişisel verileri toplamıyoruz',
+        p1: 'Uygulama bir hesap gerektirmez ve hiçbir analiz, reklam veya izleme SDK\'sı içermez. Dokunmaları, tuş vuruşlarını, eşleştirme verilerini veya kullanım geçmişini sunucularımıza yüklemiyoruz.',
+        h2: '2.Bluetooth',
+        p2: 'Uygulama, standart bir Bluetooth HID fare ve klavye görevi görmek için Bluetooth\'u kullanır. Bağlantı doğrudan cihazınız ile yakındaki bir bilgisayar arasında kurulur. Bluetooth üzerinden gönderilen girişi almayız veya saklamayız.',
+        h3: '3. Yerel Ağ',
+        p3: 'Wi-Fi modu, aynı yerel ağ üzerinde TouchMouse Agent\'ı çalıştıran bir bilgisayarı keşfeder ve ona bağlanır. Yalnızca aktif olarak tarama yaptığınızda veya bağlandığınızda kullanılır. Adresler, bağlantı noktaları ve belirteçler yalnızca cihazınızda saklanır. Bir bilgisayar seçtiğinizde, cihaz adı ve bağlantı ayrıntıları doğrudan o bilgisayara gönderilir; biz bir röleyi çalıştırmıyoruz veya bu bilgiyi almıyoruz.',
+        h4: '4. Kamera',
+        p4: 'Kamera yalnızca bilgisayar tarafından oluşturulan eşleştirme QR kodunu taramak için kullanılır. QR kodu cihazda işlenir; hiçbir fotoğraf kaydedilmedi veya yüklenmedi.',
+        h5: '5. Yerel depolama',
+        p5: 'Uygulama, bağlantı geçmişini, cihaz ayrıntılarını, eşleştirme jetonlarını, izleme dörtgeni/klavye ayarlarını, temayı ve dil tercihlerini cihazınızda saklayabilir. Bu bilgiler sunucularımıza yüklenmez. Uygulamanın silinmesi cihazdan kaldırılır.',
+        h6: '6. Üçüncü taraflar',
+        p6: 'App Store satın alma işlemleri ve para iadeleri, Apple\'ın gizlilik politikası kapsamında Apple tarafından gerçekleştirilir. Uygulama üçüncü taraf reklamlarını, analizlerini veya veri aracısı SDK\'larını içermez.',
+        h7: '7. Çocuklar',
+        p7: 'Uygulama çocuklardan kişisel bilgi toplamaz ve veri toplama amacıyla çocuklara yönelik değildir.',
+        h8: '8. Politika güncellemeleri',
+        p8: 'Gelecekteki özellikler verilerin işlenme şeklini değiştirirse bu politikayı ve App Store gizlilik açıklamasını güncelleyeceğiz.',
+        h9: '9. Geribildirim',
+        p9: 'İsteğe bağlı uygulama içi geri bildirim formunu kullanmayı tercih ederseniz geri bildirim içeriğinizi, sağladığınız tüm iletişim bilgilerini (e-posta, telefon veya mesaj kimliği), eklediğiniz ekran görüntülerini ve uygulama, işletim sistemi, yerel ayar ve sürüm bilgilerini geribildirim.autobedone.com (Çin ana karasında bulunur) adresindeki geri bildirim hizmetimize göndeririz. Bu bilgileri yalnızca geri bildirimlerinizi işleme koymak, size yanıt vermek ve Uygulamayı geliştirmek için kullanırız; reklam veya takip amacıyla kullanmayız. Lütfen gereksiz hassas bilgiler eklemeyin ve ekran görüntülerinin hassas kısımlarını çıkartın. Geri bildirimler yalnızca bu amaçlar için gerekli olduğu sürece saklanır. durunzhe666@gmail.com\'e e-posta göndererek silme talebinde bulunabilirsiniz.',
+        h10: '10. İletişim',
+        p10: 'Gizlilikle ilgili sorularınız için durunzhe666@gmail.com adresinden Runzhe Du ile iletişime geçin.',
+        back: '← Geri'
+      },
+      vi: {
+        title: 'Chính sách quyền riêng tư của PhoneTouchMouse',
+        heading: 'Chính sách quyền riêng tư của PhoneTouchMouse',
+        updated: 'Ngày có hiệu lực: 27/12/2026',
+        intro: 'PhoneTouchMouse (“Ứng dụng”) được cung cấp bởi Runzhe Du (“chúng tôi”). Chính sách này giải thích cách Ứng dụng xử lý thông tin.',
+        h1: '1. Chúng tôi không thu thập dữ liệu cá nhân',
+        p1: 'Ứng dụng không yêu cầu tài khoản và không chứa SDK phân tích, quảng cáo hoặc theo dõi. Chúng tôi không tải các lần chạm, tổ hợp phím, dữ liệu ghép nối hoặc lịch sử sử dụng lên máy chủ của mình.',
+        h2: '2. Bluetooth',
+        p2: 'Ứng dụng sử dụng Bluetooth để hoạt động như chuột và bàn phím Bluetooth HID tiêu chuẩn. Kết nối được thiết lập trực tiếp giữa thiết bị của bạn và máy tính ở gần. Chúng tôi không nhận hoặc lưu trữ dữ liệu đầu vào được gửi qua Bluetooth.',
+        h3: '3. Mạng cục bộ',
+        p3: 'Chế độ Wi-Fi phát hiện và kết nối với máy tính chạy Tác nhân TouchMouse trên cùng một mạng cục bộ. Nó chỉ được sử dụng khi bạn chủ động quét hoặc kết nối. Địa chỉ, cổng và mã thông báo chỉ được lưu trữ trên thiết bị của bạn. Khi bạn chọn một máy tính, tên thiết bị và chi tiết kết nối sẽ được gửi trực tiếp đến máy tính đó; chúng tôi không vận hành rơle hoặc nhận thông tin này.',
+        h4: '4. Máy ảnh',
+        p4: 'Máy ảnh chỉ được sử dụng để quét mã QR ghép nối do máy tính tạo ra. Mã QR được xử lý trên thiết bị; không có ảnh nào được lưu hoặc tải lên.',
+        h5: '5. Bộ nhớ cục bộ',
+        p5: 'Ứng dụng có thể lưu trữ lịch sử kết nối, chi tiết thiết bị, mã thông báo ghép nối, cài đặt bàn di chuột/bàn phím, tùy chọn chủ đề và ngôn ngữ trên thiết bị của bạn. Thông tin này không được tải lên máy chủ của chúng tôi. Xóa ứng dụng sẽ xóa ứng dụng đó khỏi thiết bị.',
+        h6: '6. Bên thứ ba',
+        p6: 'Việc mua và hoàn tiền trên App Store được Apple xử lý theo chính sách quyền riêng tư của Apple. Ứng dụng không bao gồm SDK quảng cáo, phân tích hoặc nhà môi giới dữ liệu của bên thứ ba.',
+        h7: '7. Trẻ em',
+        p7: 'Ứng dụng không thu thập thông tin cá nhân từ trẻ em và không hướng tới trẻ em để thu thập dữ liệu.',
+        h8: '8. Cập nhật chính sách',
+        p8: 'Nếu các tính năng trong tương lai thay đổi cách xử lý dữ liệu, chúng tôi sẽ cập nhật chính sách này và tiết lộ quyền riêng tư của App Store.',
+        h9: '9. Phản hồi',
+        p9: 'Nếu bạn chọn sử dụng biểu mẫu phản hồi trong ứng dụng tùy chọn, chúng tôi sẽ gửi nội dung phản hồi của bạn, mọi chi tiết liên hệ bạn cung cấp (email, số điện thoại hoặc ID tin nhắn), ảnh chụp màn hình bạn đính kèm và thông tin ứng dụng, hệ điều hành, ngôn ngữ và phiên bản tới dịch vụ phản hồi của chúng tôi tạifeedback.autobedone.com (có trụ sở tại Trung Quốc đại lục). Chúng tôi chỉ sử dụng thông tin này để xử lý phản hồi của bạn, trả lời bạn và cải thiện Ứng dụng; chúng tôi không sử dụng nó để quảng cáo hoặc theo dõi. Vui lòng không bao gồm thông tin nhạy cảm không cần thiết và che giấu các phần nhạy cảm của ảnh chụp màn hình. Phản hồi chỉ được giữ lại trong khoảng thời gian cần thiết cho những mục đích này. Bạn có thể yêu cầu xóa bằng cách gửi email cho durunzhe666@gmail.com.',
+        h10: '10. Liên hệ',
+        p10: 'Nếu có thắc mắc về quyền riêng tư, hãy liên hệ với Runzhe Du theo địa chỉ durunzhe666@gmail.com.',
+        back: '← Quay lại'
+      },
+      th: {
+        title: 'นโยบายความเป็นส่วนตัวของ PhoneTouchMouse',
+        heading: 'นโยบายความเป็นส่วนตัวของ PhoneTouchMouse',
+        updated: 'วันที่มีผลบังคับใช้: 27 ธันวาคม 2569',
+        intro: 'PhoneTouchMouse (“แอป”) ให้บริการโดย Runzhe Du (“เรา”) นโยบายนี้อธิบายวิธีที่แอปจัดการข้อมูล',
+        h1: '1. เราไม่เก็บรวบรวมข้อมูลส่วนบุคคล',
+        p1: 'แอปนี้ไม่จำเป็นต้องมีบัญชีและไม่มี SDK การวิเคราะห์ การโฆษณา หรือการติดตาม เราไม่อัปโหลดการสัมผัส การกดแป้นพิมพ์ ข้อมูลการจับคู่ หรือประวัติการใช้งานไปยังเซิร์ฟเวอร์ของเรา',
+        h2: '2. บลูทูธ',
+        p2: 'แอปใช้บลูทูธเพื่อทำหน้าที่เป็นเมาส์และคีย์บอร์ด Bluetooth HID มาตรฐาน การเชื่อมต่อเกิดขึ้นโดยตรงระหว่างอุปกรณ์ของคุณกับคอมพิวเตอร์ในบริเวณใกล้เคียง เราไม่ได้รับหรือจัดเก็บข้อมูลอินพุตที่ส่งผ่านบลูทูธ',
+        h3: '3. เครือข่ายท้องถิ่น',
+        p3: 'โหมด Wi-Fi ค้นหาและเชื่อมต่อกับคอมพิวเตอร์ที่ใช้ TouchMouse Agent บนเครือข่ายท้องถิ่นเดียวกัน ใช้เฉพาะเมื่อคุณสแกนหรือเชื่อมต่อเท่านั้น ที่อยู่ พอร์ต และโทเค็นจะถูกจัดเก็บไว้ในอุปกรณ์ของคุณเท่านั้น เมื่อคุณเลือกคอมพิวเตอร์ ชื่ออุปกรณ์และรายละเอียดการเชื่อมต่อจะถูกส่งไปยังคอมพิวเตอร์เครื่องนั้นโดยตรง เราไม่ได้ใช้งานรีเลย์หรือรับข้อมูลนี้',
+        h4: '4. กล้อง',
+        p4: 'กล้องใช้เพื่อสแกนโค้ด QR การจับคู่ที่สร้างโดยคอมพิวเตอร์เท่านั้น รหัส QR ได้รับการประมวลผลบนอุปกรณ์ ไม่มีการบันทึกหรืออัพโหลดรูปภาพ',
+        h5: '5. ที่จัดเก็บในตัวเครื่อง',
+        p5: 'แอพอาจจัดเก็บประวัติการเชื่อมต่อ รายละเอียดอุปกรณ์ โทเค็นการจับคู่ การตั้งค่าแทร็กแพด/คีย์บอร์ด ธีมและการตั้งค่าภาษาบนอุปกรณ์ของคุณ ข้อมูลนี้ไม่ได้อัปโหลดไปยังเซิร์ฟเวอร์ของเรา การลบแอปจะเป็นการลบออกจากอุปกรณ์',
+        h6: '6. บุคคลที่สาม',
+        p6: 'Apple จัดการการซื้อและการคืนเงินจาก App Store ภายใต้นโยบายความเป็นส่วนตัวของ Apple แอปนี้ไม่รวมโฆษณาของบุคคลที่สาม การวิเคราะห์ หรือ SDK นายหน้าข้อมูล',
+        h7: '7. เด็กๆ',
+        p7: 'แอปไม่ได้เก็บรวบรวมข้อมูลส่วนบุคคลจากเด็กและไม่ได้มุ่งเป้าไปที่เด็กในการรวบรวมข้อมูล',
+        h8: '8. การปรับปรุงนโยบาย',
+        p8: 'หากคุณสมบัติในอนาคตเปลี่ยนแปลงวิธีจัดการข้อมูล เราจะอัปเดตนโยบายนี้และการเปิดเผยความเป็นส่วนตัวของ App Store',
+        h9: '9. ข้อเสนอแนะ',
+        p9: 'หากคุณเลือกที่จะใช้แบบฟอร์มคำติชมในแอปเสริม เราจะส่งเนื้อหาคำติชมของคุณ รายละเอียดการติดต่อใด ๆ ที่คุณให้ไว้ (อีเมล โทรศัพท์ หรือรหัสข้อความ) ภาพหน้าจอที่คุณแนบ และข้อมูลแอป ระบบปฏิบัติการ สถานที่ และเวอร์ชันไปยังบริการคำติชมของเราที่feedback.autobedone.com (ตั้งอยู่ในจีนแผ่นดินใหญ่) เราใช้ข้อมูลนี้เพื่อจัดการกับคำติชมของคุณ ตอบกลับคุณ และปรับปรุงแอปเท่านั้น เราไม่ได้ใช้มันเพื่อการโฆษณาหรือการติดตาม โปรดอย่าใส่ข้อมูลที่ละเอียดอ่อนโดยไม่จำเป็นและแก้ไขส่วนที่ละเอียดอ่อนของภาพหน้าจอ ความคิดเห็นจะถูกเก็บไว้ตราบเท่าที่จำเป็นสำหรับวัตถุประสงค์เหล่านี้เท่านั้น คุณสามารถขอลบได้โดยส่งอีเมลไปที่ durunzhe666@gmail.com',
+        h10: '10. ติดต่อ',
+        p10: 'หากมีคำถามเกี่ยวกับความเป็นส่วนตัว โปรดติดต่อ Runzhe Du ที่ durunzhe666@gmail.com',
+        back: '← กลับ'
+      },
+      nl: {
+        title: 'Privacybeleid van PhoneTouchMouse',
+        heading: 'Privacybeleid van PhoneTouchMouse',
+        updated: 'Ingangsdatum: 27 december 2026',
+        intro: 'PhoneTouchMouse (de “App”) wordt geleverd door Runzhe Du (“wij”). In dit beleid wordt uitgelegd hoe de app omgaat met informatie.',
+        h1: '1. Wij verzamelen geen persoonlijke gegevens',
+        p1: 'De app vereist geen account en bevat geen analyse-, reclame- of tracking-SDK\'s. We uploaden geen aanrakingen, toetsaanslagen, koppelingsgegevens of gebruiksgeschiedenis naar onze servers.',
+        h2: '2. Bluetooth',
+        p2: 'De app gebruikt Bluetooth om te fungeren als een standaard Bluetooth HID-muis en -toetsenbord. De verbinding wordt rechtstreeks tot stand gebracht tussen uw apparaat en een computer in de buurt. We ontvangen of bewaren de invoer die via Bluetooth wordt verzonden niet.',
+        h3: '3. Lokaal netwerk',
+        p3: 'De Wi-Fi-modus detecteert en maakt verbinding met een computer waarop de TouchMouse Agent op hetzelfde lokale netwerk draait. Het wordt alleen gebruikt wanneer u actief scant of verbinding maakt. Adressen, poorten en tokens worden alleen op uw apparaat opgeslagen. Wanneer u een computer kiest, worden een apparaatnaam en verbindingsgegevens rechtstreeks naar die computer verzonden; wij bedienen geen relais en ontvangen deze informatie niet.',
+        h4: '4. Camera',
+        p4: 'De camera wordt alleen gebruikt om een door de computer gegenereerde koppelings-QR-code te scannen. De QR-code wordt op het apparaat verwerkt; er wordt geen foto opgeslagen of geüpload.',
+        h5: '5. Lokale opslag',
+        p5: 'De App kan verbindingsgeschiedenis, apparaatgegevens, koppelingstokens, trackpad-/toetsenbordinstellingen, thema- en taalvoorkeuren op uw apparaat opslaan. Deze informatie wordt niet naar onze servers geüpload. Als u de app verwijdert, wordt deze van het apparaat verwijderd.',
+        h6: '6. Derden',
+        p6: 'Aankopen en restituties in de App Store worden door Apple afgehandeld volgens het privacybeleid van Apple. De app bevat geen SDK\'s voor advertenties, analyses of datamakelaars van derden.',
+        h7: '7. Kinderen',
+        p7: 'De App verzamelt geen persoonlijke informatie van kinderen en is niet gericht op kinderen voor het verzamelen van gegevens.',
+        h8: '8. Beleidsupdates',
+        p8: 'Als toekomstige functies de manier waarop gegevens worden verwerkt veranderen, zullen we dit beleid en de privacyverklaring van de App Store bijwerken.',
+        h9: '9. Feedback',
+        p9: 'Als u ervoor kiest om het optionele in-app-feedbackformulier te gebruiken, sturen we uw feedbackinhoud, alle contactgegevens die u verstrekt (e-mail, telefoon of berichten-ID), de schermafbeeldingen die u bijvoegt en app-, besturingssysteem-, landinstelling- en versie-informatie naar onze feedbackservice op feedback.autobedone.com (gevestigd op het vasteland van China). Wij gebruiken deze informatie uitsluitend om uw feedback te verwerken, op u te reageren en de App te verbeteren; we gebruiken het niet voor reclame of tracking. Voeg geen onnodige gevoelige informatie toe en redigeer gevoelige delen van schermafbeeldingen. Feedback wordt slechts bewaard zolang als nodig is voor deze doeleinden. U kunt verwijdering aanvragen door een e-mail te sturen naar durunzhe666@gmail.com.',
+        h10: '10. Contactpersoon',
+        p10: 'Neem voor privacyvragen contact op met Runzhe Du via durunzhe666@gmail.com.',
+        back: '← Terug'
+      },
+      pl: {
+        title: 'Polityka prywatności PhoneTouchMouse',
+        heading: 'Polityka prywatności PhoneTouchMouse',
+        updated: 'Data wejścia w życie: 27 grudnia 2026 r',
+        intro: 'PhoneTouchMouse („Aplikacja”) jest dostarczana przez Runzhe Du („my”). Niniejsza polityka wyjaśnia, w jaki sposób Aplikacja obsługuje informacje.',
+        h1: '1. Nie zbieramy danych osobowych',
+        p1: 'Aplikacja nie wymaga konta i nie zawiera zestawów SDK do analiz, reklam ani śledzenia. Nie przesyłamy na nasze serwery dotknięć, naciśnięć klawiszy, danych parowania ani historii użytkowania.',
+        h2: '2. Bluetooth',
+        p2: 'Aplikacja korzysta z technologii Bluetooth i działa jak standardowa mysz i klawiatura Bluetooth HID. Połączenie nawiązywane jest bezpośrednio pomiędzy Twoim urządzeniem a pobliskim komputerem. Nie odbieramy ani nie przechowujemy danych wejściowych przesyłanych przez Bluetooth.',
+        h3: '3. Sieć lokalna',
+        p3: 'Tryb Wi-Fi wykrywa i łączy się z komputerem z uruchomionym agentem TouchMouse w tej samej sieci lokalnej. Jest używany tylko wtedy, gdy aktywnie skanujesz lub łączysz się. Adresy, porty i tokeny są przechowywane wyłącznie na Twoim urządzeniu. Gdy wybierzesz komputer, nazwa urządzenia i szczegóły połączenia zostaną przesłane bezpośrednio do tego komputera; nie obsługujemy przekaźników ani nie otrzymujemy tych informacji.',
+        h4: '4. Aparat',
+        p4: 'Aparat służy wyłącznie do skanowania kodu QR parującego wygenerowanego przez komputer. Kod QR jest przetwarzany na urządzeniu; żadne zdjęcie nie jest zapisywane ani przesyłane.',
+        h5: '5. Magazyn lokalny',
+        p5: 'Aplikacja może przechowywać historię połączeń, szczegóły urządzenia, tokeny parowania, ustawienia gładzika/klawiatury, preferencje dotyczące motywu i języka na Twoim urządzeniu. Informacje te nie są przesyłane na nasze serwery. Usunięcie aplikacji powoduje usunięcie jej z urządzenia.',
+        h6: '6. Osoby trzecie',
+        p6: 'Zakupy i zwroty środków w App Store są obsługiwane przez Apple zgodnie z polityką prywatności Apple. Aplikacja nie zawiera zewnętrznych pakietów reklamowych, analitycznych ani pakietów SDK brokerów danych.',
+        h7: '7. Dzieci',
+        p7: 'Aplikacja nie zbiera danych osobowych od dzieci i nie jest skierowana do dzieci w celu gromadzenia danych.',
+        h8: '8. Aktualizacje zasad',
+        p8: 'Jeśli przyszłe funkcje zmienią sposób przetwarzania danych, zaktualizujemy tę politykę i informację o ochronie prywatności w App Store.',
+        h9: '9. Informacje zwrotne',
+        p9: 'Jeśli zdecydujesz się skorzystać z opcjonalnego formularza opinii w aplikacji, wyślemy treść Twojej opinii, wszelkie podane przez Ciebie dane kontaktowe (e-mail, numer telefonu lub identyfikator wiadomości), załączone zrzuty ekranu oraz informacje o aplikacji, systemie operacyjnym, lokalizacji i wersji do naszego serwisu opinii pod adresem feedback.autobedone.com (zlokalizowanego w Chinach kontynentalnych). Używamy tych informacji wyłącznie w celu obsługi Twoich opinii, odpowiadania na Twoje pytania i ulepszania Aplikacji; nie używamy go do celów reklamowych ani śledzenia. Prosimy nie zamieszczać niepotrzebnych, wrażliwych informacji i redagować wrażliwe fragmenty zrzutów ekranu. Informacje zwrotne są przechowywane wyłącznie tak długo, jak jest to konieczne do tych celów. Możesz poprosić o usunięcie, wysyłając wiadomość e-mail do durunzhe666@gmail.com.',
+        h10: '10. Kontakt',
+        p10: 'W przypadku pytań dotyczących prywatności skontaktuj się z Runzhe Du pod adresem durunzhe666@gmail.com.',
+        back: '← Powrót'
+      },
     },
     support: {
       en: {
@@ -511,24 +892,27 @@
     }
   };
 
-  const normalize = (raw) => {
+  const normalize = (raw, allowExtra) => {
     if (!raw) return 'en';
     const v = String(raw).toLowerCase();
     if (v.startsWith('zh')) return /tw|hk|hant/.test(v) ? 'zh-Hant' : 'zh-Hans';
     if (v.startsWith('fr')) return 'fr';
     if (v.startsWith('es')) return 'es';
     if (v.startsWith('ar')) return 'ar';
+    const base = v.split(/[-_]/)[0];
+    if (EXTRA_CODES.has(base)) return allowExtra ? base : 'en';
     return 'en';
   };
+  const allowExtra = PAGE === 'privacy';
   const detect = () => {
     const q = new URLSearchParams(location.search).get('lang');
-    if (q) return normalize(q);
+    if (q) return normalize(q, allowExtra);
     const stored = localStorage.getItem('ptm-lang');
-    if (stored) return normalize(stored);
-    return normalize((navigator.languages && navigator.languages[0]) || navigator.language);
+    if (stored) return normalize(stored, allowExtra);
+    return normalize((navigator.languages && navigator.languages[0]) || navigator.language, allowExtra);
   };
   const select = document.getElementById('lang');
-  for (const [code, label] of LANGS) {
+  for (const [code, label] of (allowExtra ? LANGS.concat(EXTRA_LANGS) : LANGS)) {
     const opt = document.createElement('option');
     opt.value = code;
     opt.textContent = label;
@@ -536,19 +920,21 @@
   }
   const apply = (lang) => {
     const page = T[PAGE] || T.home;
-    const dict = page[lang] || page.en;
-    document.documentElement.lang = lang;
-    document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+    const usable = page[lang] && (allowExtra || !EXTRA_CODES.has(lang));
+    const active = usable ? lang : 'en';
+    const dict = page[active] || page.en;
+    document.documentElement.lang = active;
+    document.documentElement.dir = active === 'ar' ? 'rtl' : 'ltr';
     document.title = dict.title;
     document.querySelectorAll('[data-i18n]').forEach((el) => {
       const key = el.dataset.i18n;
-      const value = dict[key] ?? (NAV[lang] && NAV[lang][key]);
+      const value = dict[key] ?? (NAV[active] && NAV[active][key]);
       if (value != null) el.textContent = value;
     });
-    select.value = lang;
-    localStorage.setItem('ptm-lang', lang);
+    select.value = active;
+    localStorage.setItem('ptm-lang', active);
     const url = new URL(location.href);
-    url.searchParams.set('lang', lang);
+    url.searchParams.set('lang', active);
     history.replaceState(null, '', url);
   };
   select.addEventListener('change', () => apply(select.value));
