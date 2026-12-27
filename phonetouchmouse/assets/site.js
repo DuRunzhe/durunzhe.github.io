@@ -267,7 +267,7 @@
         h8: '8. تحديثات السياسة',
         p8: 'إذا غيّرت ميزات مستقبلية طريقة معالجة البيانات، سنحدّث هذه السياسة وإفصاح الخصوصية في App Store.',
         h9: '9. ردود الفعل',
-        p9: 'إذا اخترت استخدام نموذج التعليقات الاختياري داخل التطبيق، فسنرسل محتوى تعليقاتك وأي تفاصيل اتصال تقدمها (البريد الإلكتروني أو الهاتف أو معرف المراسلة) ولقطات الشاشة التي ترفقها ومعلومات التطبيق ونظام التشغيل والإعدادات المحلية والإصدار إلى خدمة التعليقات لدينا على Feedback.autobedone.com (الموجود في الصين القارية). نحن نستخدم هذه المعلومات فقط للتعامل مع تعليقاتك والرد عليك وتحسين التطبيق؛ نحن لا نستخدمها للإعلان أو التتبع. يرجى عدم تضمين معلومات حساسة غير ضرورية وتنقيح الأجزاء الحساسة من لقطات الشاشة. يتم الاحتفاظ بالتعليقات فقط طالما كانت هناك حاجة لهذه الأغراض. يمكنك طلب الحذف عن طريق إرسال بريد إلكتروني إلى durunzhe666@gmail.com.',
+        p9: 'إذا اخترت استخدام نموذج التعليقات الاختياري داخل التطبيق، فسنرسل محتوى تعليقاتك وأي تفاصيل اتصال تقدمها (البريد الإلكتروني أو الهاتف أو معرف المراسلة) ولقطات الشاشة التي ترفقها ومعلومات التطبيق ونظام التشغيل والإعدادات المحلية والإصدار إلى خدمة التعليقات لدينا على feedback.autobedone.com (الموجود في الصين القارية). نحن نستخدم هذه المعلومات فقط للتعامل مع تعليقاتك والرد عليك وتحسين التطبيق؛ نحن لا نستخدمها للإعلان أو التتبع. يرجى عدم تضمين معلومات حساسة غير ضرورية وتنقيح الأجزاء الحساسة من لقطات الشاشة. يتم الاحتفاظ بالتعليقات فقط طالما كانت هناك حاجة لهذه الأغراض. يمكنك طلب الحذف عن طريق إرسال بريد إلكتروني إلى durunzhe666@gmail.com.',
         h10: '10. التواصل',
         p10: 'لأسئلة الخصوصية: Runzhe Du، durunzhe666@gmail.com.',
         back: '← العودة إلى PhoneTouchMouse'
@@ -375,9 +375,9 @@
         h8: '8. Обновления политики',
         p8: 'Если будущие функции изменят способ обработки данных, мы обновим эту политику и раскрытие конфиденциальности в App Store.',
         h9: '9. Обратная связь',
-        p9: 'Если вы решите использовать дополнительную форму обратной связи в приложении, мы отправим содержание вашего отзыва, все предоставленные вами контактные данные (адрес электронной почты, номер телефона или идентификатор обмена сообщениями), прикрепленные вами снимки экрана, а также информацию о приложении, операционной системе, локали и версии в нашу службу обратной связи по адресу Feedback.autobedone.com (расположенную в материковом Китае). Мы используем эту информацию только для обработки ваших отзывов, ответа вам и улучшения приложения; мы не используем его для рекламы или отслеживания. Пожалуйста, не включайте ненужную конфиденциальную информацию и не редактируйте конфиденциальные части снимков экрана. Обратная связь сохраняется только до тех пор, пока это необходимо для этих целей. Вы можете запросить удаление, отправив электронное письмо durunzhe666@gmail.com.',
+        p9: 'Если вы решите использовать дополнительную форму обратной связи в приложении, мы отправим содержание вашего отзыва, все предоставленные вами контактные данные (адрес электронной почты, номер телефона или идентификатор обмена сообщениями), прикрепленные вами снимки экрана, а также информацию о приложении, операционной системе, локали и версии в нашу службу обратной связи по адресу feedback.autobedone.com (расположенную в материковом Китае). Мы используем эту информацию только для обработки ваших отзывов, ответа вам и улучшения приложения; мы не используем его для рекламы или отслеживания. Пожалуйста, не включайте ненужную конфиденциальную информацию и не редактируйте конфиденциальные части снимков экрана. Обратная связь сохраняется только до тех пор, пока это необходимо для этих целей. Вы можете запросить удаление, отправив электронное письмо durunzhe666@gmail.com.',
         h10: '10. Контакт',
-        p10: 'По вопросам конфиденциальности обращайтесь к Рунже Ду по адресу durunzhe666@gmail.com.',
+        p10: 'По вопросам конфиденциальности обращайтесь к Runzhe Du по адресу durunzhe666@gmail.com.',
         back: '← Назад'
       },
       ja: {
@@ -402,7 +402,7 @@
         h8: '8. ポリシーの更新',
         p8: '将来の機能でデータの処理方法が変更された場合は、このポリシーと App Store のプライバシー開示を更新します。',
         h9: '9. フィードバック',
-        p9: 'オプションのアプリ内フィードバック フォームの使用を選択した場合、フィードバック コンテンツ、提供した連絡先詳細 (電子メール、電話番号、またはメッセージング ID)、添付したスクリーンショット、およびアプリ、OS、ロケール、バージョン情報が、フィードバック サービス (中国本土にあります) Facebook のフィードバック サービスに送信されます。当社はこの情報を、お客様からのフィードバックの処理、返信、およびアプリの改善のためにのみ使用します。広告や追跡には使用しません。不要な機密情報を含めたり、スクリーンショットの機密部分を編集したりしないでください。フィードバックは、これらの目的に必要な期間のみ保持されます。 durunzhe666@gmail.com に電子メールを送信して削除をリクエストできます。',
+        p9: 'オプションのアプリ内フィードバック フォームの使用を選択した場合、フィードバック コンテンツ、提供した連絡先詳細 (電子メール、電話番号、またはメッセージング ID)、添付したスクリーンショット、およびアプリ、OS、ロケール、バージョン情報が、フィードバック サービス feedback.autobedone.com (中国本土にあります) に送信されます。当社はこの情報を、お客様からのフィードバックの処理、返信、およびアプリの改善のためにのみ使用します。広告や追跡には使用しません。不要な機密情報を含めたり、スクリーンショットの機密部分を編集したりしないでください。フィードバックは、これらの目的に必要な期間のみ保持されます。 durunzhe666@gmail.com に電子メールを送信して削除をリクエストできます。',
         h10: '10. 連絡先',
         p10: 'プライバシーに関する質問については、Runzhe Du (durunzhe666@gmail.com) までご連絡ください。',
         back: '← 戻る'
@@ -456,9 +456,9 @@
         h8: '8. नीति अद्यतन',
         p8: 'यदि भविष्य की सुविधाओं में डेटा प्रबंधन के तरीके में बदलाव होता है, तो हम इस नीति और ऐप स्टोर गोपनीयता प्रकटीकरण को अपडेट करेंगे।',
         h9: '9. प्रतिक्रिया',
-        p9: 'यदि आप वैकल्पिक इन-ऐप फीडबैक फॉर्म का उपयोग करना चुनते हैं, तो हम आपकी फीडबैक सामग्री, आपके द्वारा प्रदान किया गया कोई भी संपर्क विवरण (ईमेल, फोन या मैसेजिंग आईडी), आपके द्वारा संलग्न स्क्रीनशॉट, और ऐप, ओएस, लोकेल और संस्करण की जानकारी हमारी फीडबैक सेवा को फीडबैक.ऑटोबेडोन.कॉम (मुख्य भूमि चीन में स्थित) पर भेजते हैं। हम इस जानकारी का उपयोग केवल आपकी प्रतिक्रिया को संभालने, आपको जवाब देने और ऐप को बेहतर बनाने के लिए करते हैं; हम इसका उपयोग विज्ञापन या ट्रैकिंग के लिए नहीं करते हैं। कृपया अनावश्यक संवेदनशील जानकारी शामिल न करें और स्क्रीनशॉट के संवेदनशील हिस्सों को संपादित न करें। फीडबैक को केवल तब तक ही रखा जाता है जब तक इन उद्देश्यों के लिए आवश्यक हो। आप durunzhe666@gmail.com को ईमेल करके हटाने का अनुरोध कर सकते हैं।',
+        p9: 'यदि आप वैकल्पिक इन-ऐप फीडबैक फॉर्म का उपयोग करना चुनते हैं, तो हम आपकी फीडबैक सामग्री, आपके द्वारा प्रदान किया गया कोई भी संपर्क विवरण (ईमेल, फोन या मैसेजिंग आईडी), आपके द्वारा संलग्न स्क्रीनशॉट, और ऐप, ओएस, लोकेल और संस्करण की जानकारी हमारी फीडबैक सेवा को feedback.autobedone.com (मुख्य भूमि चीन में स्थित) पर भेजते हैं। हम इस जानकारी का उपयोग केवल आपकी प्रतिक्रिया को संभालने, आपको जवाब देने और ऐप को बेहतर बनाने के लिए करते हैं; हम इसका उपयोग विज्ञापन या ट्रैकिंग के लिए नहीं करते हैं। कृपया अनावश्यक संवेदनशील जानकारी शामिल न करें और स्क्रीनशॉट के संवेदनशील हिस्सों को संपादित न करें। फीडबैक को केवल तब तक ही रखा जाता है जब तक इन उद्देश्यों के लिए आवश्यक हो। आप durunzhe666@gmail.com को ईमेल करके हटाने का अनुरोध कर सकते हैं।',
         h10: '10. संपर्क करें',
-        p10: 'गोपनीयता संबंधी प्रश्नों के लिए, durunzhe666@gmail.com पर रुन्झे डू से संपर्क करें।',
+        p10: 'गोपनीयता संबंधी प्रश्नों के लिए, durunzhe666@gmail.com पर Runzhe Du से संपर्क करें।',
         back: '← वापस'
       },
       id: {
@@ -510,7 +510,7 @@
         h8: '8. Politika güncellemeleri',
         p8: 'Gelecekteki özellikler verilerin işlenme şeklini değiştirirse bu politikayı ve App Store gizlilik açıklamasını güncelleyeceğiz.',
         h9: '9. Geribildirim',
-        p9: 'İsteğe bağlı uygulama içi geri bildirim formunu kullanmayı tercih ederseniz geri bildirim içeriğinizi, sağladığınız tüm iletişim bilgilerini (e-posta, telefon veya mesaj kimliği), eklediğiniz ekran görüntülerini ve uygulama, işletim sistemi, yerel ayar ve sürüm bilgilerini geribildirim.autobedone.com (Çin ana karasında bulunur) adresindeki geri bildirim hizmetimize göndeririz. Bu bilgileri yalnızca geri bildirimlerinizi işleme koymak, size yanıt vermek ve Uygulamayı geliştirmek için kullanırız; reklam veya takip amacıyla kullanmayız. Lütfen gereksiz hassas bilgiler eklemeyin ve ekran görüntülerinin hassas kısımlarını çıkartın. Geri bildirimler yalnızca bu amaçlar için gerekli olduğu sürece saklanır. durunzhe666@gmail.com\'e e-posta göndererek silme talebinde bulunabilirsiniz.',
+        p9: 'İsteğe bağlı uygulama içi geri bildirim formunu kullanmayı tercih ederseniz geri bildirim içeriğinizi, sağladığınız tüm iletişim bilgilerini (e-posta, telefon veya mesaj kimliği), eklediğiniz ekran görüntülerini ve uygulama, işletim sistemi, yerel ayar ve sürüm bilgilerini feedback.autobedone.com (Çin ana karasında bulunur) adresindeki geri bildirim hizmetimize göndeririz. Bu bilgileri yalnızca geri bildirimlerinizi işleme koymak, size yanıt vermek ve Uygulamayı geliştirmek için kullanırız; reklam veya takip amacıyla kullanmayız. Lütfen gereksiz hassas bilgiler eklemeyin ve ekran görüntülerinin hassas kısımlarını çıkartın. Geri bildirimler yalnızca bu amaçlar için gerekli olduğu sürece saklanır. durunzhe666@gmail.com\'e e-posta göndererek silme talebinde bulunabilirsiniz.',
         h10: '10. İletişim',
         p10: 'Gizlilikle ilgili sorularınız için durunzhe666@gmail.com adresinden Runzhe Du ile iletişime geçin.',
         back: '← Geri'
@@ -537,7 +537,7 @@
         h8: '8. Cập nhật chính sách',
         p8: 'Nếu các tính năng trong tương lai thay đổi cách xử lý dữ liệu, chúng tôi sẽ cập nhật chính sách này và tiết lộ quyền riêng tư của App Store.',
         h9: '9. Phản hồi',
-        p9: 'Nếu bạn chọn sử dụng biểu mẫu phản hồi trong ứng dụng tùy chọn, chúng tôi sẽ gửi nội dung phản hồi của bạn, mọi chi tiết liên hệ bạn cung cấp (email, số điện thoại hoặc ID tin nhắn), ảnh chụp màn hình bạn đính kèm và thông tin ứng dụng, hệ điều hành, ngôn ngữ và phiên bản tới dịch vụ phản hồi của chúng tôi tạifeedback.autobedone.com (có trụ sở tại Trung Quốc đại lục). Chúng tôi chỉ sử dụng thông tin này để xử lý phản hồi của bạn, trả lời bạn và cải thiện Ứng dụng; chúng tôi không sử dụng nó để quảng cáo hoặc theo dõi. Vui lòng không bao gồm thông tin nhạy cảm không cần thiết và che giấu các phần nhạy cảm của ảnh chụp màn hình. Phản hồi chỉ được giữ lại trong khoảng thời gian cần thiết cho những mục đích này. Bạn có thể yêu cầu xóa bằng cách gửi email cho durunzhe666@gmail.com.',
+        p9: 'Nếu bạn chọn sử dụng biểu mẫu phản hồi trong ứng dụng tùy chọn, chúng tôi sẽ gửi nội dung phản hồi của bạn, mọi chi tiết liên hệ bạn cung cấp (email, số điện thoại hoặc ID tin nhắn), ảnh chụp màn hình bạn đính kèm và thông tin ứng dụng, hệ điều hành, ngôn ngữ và phiên bản tới dịch vụ phản hồi của chúng tôi tại feedback.autobedone.com (có trụ sở tại Trung Quốc đại lục). Chúng tôi chỉ sử dụng thông tin này để xử lý phản hồi của bạn, trả lời bạn và cải thiện Ứng dụng; chúng tôi không sử dụng nó để quảng cáo hoặc theo dõi. Vui lòng không bao gồm thông tin nhạy cảm không cần thiết và che giấu các phần nhạy cảm của ảnh chụp màn hình. Phản hồi chỉ được giữ lại trong khoảng thời gian cần thiết cho những mục đích này. Bạn có thể yêu cầu xóa bằng cách gửi email cho durunzhe666@gmail.com.',
         h10: '10. Liên hệ',
         p10: 'Nếu có thắc mắc về quyền riêng tư, hãy liên hệ với Runzhe Du theo địa chỉ durunzhe666@gmail.com.',
         back: '← Quay lại'
