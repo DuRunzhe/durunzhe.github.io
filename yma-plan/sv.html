@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Integritetspolicy — YimaPlan</title>
+    <style>
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; max-width: 800px; margin: 0 auto; padding: 20px 24px 60px; line-height: 1.8; color: #333; }
+        h1 { font-size: 1.8em; }
+        h2 { font-size: 1.3em; margin-top: 32px; border-bottom: 1px solid #eee; padding-bottom: 6px; }
+        h3 { font-size: 1.1em; margin-top: 24px; }
+        p, li { margin: 8px 0; }
+        ul { padding-left: 20px; }
+        table { border-collapse: collapse; margin: 12px 0; width: 100%; }
+        th, td { border: 1px solid #ddd; padding: 8px 12px; text-align: left; font-size: 0.95em; }
+        th { background: #f5f5f5; }
+        .updated { color: #888; font-size: 0.9em; margin-bottom: 24px; }
+        .lang-switch { text-align: right; font-size: 0.9em; margin-bottom: 16px; line-height: 1.9; }
+        a { color: #E05848; }
+    </style>
+</head>
+<body>
+
+<p class="lang-switch"><a href="./">中文</a> | <a href="./zh-hant.html">繁體中文</a> | <a href="./en.html">English</a> | <a href="./es.html">Español</a> | <a href="./fr.html">Français</a> | <a href="./de.html">Deutsch</a> | <a href="./it.html">Italiano</a> | <a href="./ja.html">日本語</a> | <a href="./ko.html">한국어</a> | <a href="./pt.html">Português</a> | <a href="./ru.html">Русский</a> | <a href="./ar.html">العربية</a> | <a href="./hi.html">हिन्दी</a> | <a href="./id.html">Bahasa Indonesia</a> | <a href="./tr.html">Türkçe</a> | <a href="./nl.html">Nederlands</a> | <a href="./pl.html">Polski</a> | <a href="./uk.html">Українська</a> | <a href="./vi.html">Tiếng Việt</a> | <a href="./th.html">ไทย</a> | <a href="./ms.html">Bahasa Melayu</a> | Svenska | <a href="./da.html">Dansk</a> | <a href="./no.html">Norsk bokmål</a> | <a href="./fi.html">Suomi</a> | <a href="./cs.html">Čeština</a> | <a href="./sk.html">Slovenčina</a> | <a href="./hu.html">Magyar</a> | <a href="./ro.html">Română</a> | <a href="./hr.html">Hrvatski</a> | <a href="./el.html">Ελληνικά</a> | <a href="./he.html">עברית</a> | <a href="./ca.html">Català</a> | <a href="./bo.html">བོད་ཡིག</a> | <a href="./mn.html">Монгол</a> | <a href="./ta.html">தமிழ்</a> · <a href="./terms-sv.html">Användaravtal</a></p>
+
+<h1>Integritetspolicy</h1>
+<p class="updated">Senast uppdaterad: 27 december 2026</p>
+
+<p>Denna integritetspolicy gäller för mobilappen "<strong>YimaPlan</strong>" (姨妈计划) ("Appen"). Vi tar din integritet på allvar, särskilt när det gäller hälsorelaterade uppgifter. Denna policy förklarar hur vi samlar in, använder, lagrar och skyddar din information.</p>
+
+<h2>1. Uppgifter vi samlar in</h2>
+
+<p>Appen samlar endast in hälsorelaterade uppgifter som du själv väljer att registrera:</p>
+
+<table>
+    <tr><th>Uppgiftstyp</th><th>Beskrivning</th></tr>
+    <tr><td>Start- och slutdatum för mens</td><td>Dina registrerade datum för menscykeln</td></tr>
+    <tr><td>Blödningsmängd</td><td>Den blödningsintensitet du valt (Lite/Måttligt/Mycket)</td></tr>
+    <tr><td>Symptomtaggar</td><td>De symptombeskrivningar du valt</td></tr>
+    <tr><td>Anteckningar</td><td>Fritextanteckningar som du skriver in</td></tr>
+    <tr><td>Profilnamn / avatarlyckod</td><td>Dina visningsinställningar för profilen</td></tr>
+    <tr><td>Aviseringsinställningar</td><td>Din påminnelsetid och dina på/av-inställningar</td></tr>
+</table>
+
+<p><strong>Appen samlar inte automatiskt in</strong> ditt namn, ditt telefonnummer, din e-postadress, din exakta position, dina kontakter, innehållet i ditt fotobibliotek eller din reklamidentifierare. Ingen kontoregistrering krävs, och dessa uppgifter laddas inte upp till utvecklarens servrar.</p>
+
+<p>Om du väljer att använda Feedback tar vi emot din e-postadress, ditt meddelandeinnehåll och eventuella bilagor som du väljer att bifoga, och detta först efter att du själv har skrivit och skickat e-postmeddelandet i din systemapp för e-post. Informationen används endast för att hantera din feedback; se <a href="#email-feedback">Avsnitt 9</a>.</p>
+
+<h2>2. Lagring av uppgifter</h2>
+
+<table>
+    <tr><th>Lagringsplats</th><th>Uppgiftstyper</th><th>Kopplad till användaridentitet</th></tr>
+    <tr><td>SQLite-databas på enheten</td><td>Alla uppgifter</td><td>Nej (endast lokalt på enheten)</td></tr>
+    <tr><td>Apple iCloud</td><td>Mensuppgifter, symptom, anteckningar, profilinformation</td><td>Ja (via ditt Apple-ID, för synkronisering mellan enheter)</td></tr>
+    <tr><td>SharedPreferences på enheten</td><td>Aviseringsinställningar</td><td>Nej</td></tr>
+</table>
+
+<p><strong>Viktigt att känna till</strong>:</p>
+<ul>
+    <li>Dina mensuppgifter synkroniseras mellan dina enheter via Apple iCloud. Integritet och säkerhet i iCloud hanteras av Apple Inc. Se <a href="https://www.apple.com/legal/privacy/">Apples integritetspolicy</a>.</li>
+    <li>Appen <strong>driver inte egna servrar</strong> och samlar inte automatiskt in, laddar inte upp och lagrar inte dina cykeluppgifter på distans. E-post som du skickar via Feedback passerar inte genom någon feedbackserver som drivs av Appen; se <a href="#email-feedback">Avsnitt 9</a>.</li>
+    <li>Dina cykeluppgifter lagras uteslutande på din enhet och i ditt personliga iCloud-konto, och utvecklaren har ingen åtkomst till dem. Endast e-post som du själv väljer att skicka når utvecklarens brevlåda.</li>
+    <li>Du kan när som helst hantera eller radera Appens iCloud-uppgifter i iPhone-inställningar → [Ditt namn] → iCloud → Hantera kontolagring.</li>
+</ul>
+
+<h2>3. Hur vi använder dina uppgifter</h2>
+<p>Dina uppgifter används endast för följande ändamål:</p>
+<ul>
+    <li><strong>Grundläggande funktioner</strong>: Beräkna och förutsäga mens samt visa cykelkalender och historik.</li>
+    <li><strong>Aviseringar</strong>: Skicka lokala påminnelser utifrån dina inställningar.</li>
+    <li><strong>Datasynkronisering</strong>: Synkronisera uppgifter mellan dina Apple-enheter via iCloud.</li>
+    <li><strong>Lokal analys</strong>: Generera cykelstatistik och diagram på enheten (synligt endast för dig).</li>
+</ul>
+<p>Vi använder <strong>inte</strong> dina uppgifter för reklam, användarprofilering, automatiskt beslutsfattande eller några kommersiella ändamål.</p>
+
+<h2>4. Delning och utlämnande av uppgifter</h2>
+<p>Vi delar <strong>inte</strong> dina uppgifter med någon tredje part. De enda undantagen är:</p>
+<ul>
+    <li><strong>Rättsliga krav</strong>: När det krävs enligt tillämplig lag, förordning eller myndighetsbeslut.</li>
+    <li><strong>iCloud-tjänsten</strong>: När du aktiverar iCloud-synkronisering överförs och lagras uppgifter via Apples iCloud-infrastruktur (i enlighet med Apples integritetspolicy).</li>
+    <li><strong>E-posttjänsten</strong>: När du kontaktar oss via din systemapp för e-post överförs och lagras meddelandet av din e-postleverantör enligt dennas integritetspolicy. Vi tar endast emot det e-postmeddelande som du väljer att skicka.</li>
+</ul>
+
+<h2>5. Datasäkerhet</h2>
+<ul>
+    <li>Lokala uppgifter lagras i din enhets skyddade lagringsutrymme och skyddas av systemövergripande säkerhetsfunktioner i iOS.</li>
+    <li>Överföring och lagring av iCloud-uppgifter använder kryptering från Apple (änd-till-änd kryptering när det är aktiverat).</li>
+    <li>E-post överförs och lagras av din e-postleverantör. Vänligen skydda ditt e-postkonto och din enhet.</li>
+    <li>Även om vi vidtar rimliga åtgärder är ingen metod för elektronisk lagring till 100 % säker.</li>
+</ul>
+
+<h2>6. Dina rättigheter</h2>
+<p>Du har full kontroll över dina uppgifter i Appen:</p>
+<ul>
+    <li><strong>Visa och exportera</strong>: Appen erbjuder en funktion för dataexport. Du kan när som helst exportera alla dina uppgifter i CSV-format.</li>
+    <li><strong>Ändra och radera</strong>: Du kan ändra eller radera alla poster i Appen.</li>
+    <li><strong>Fullständig borttagning</strong>: Om du avinstallerar Appen tas uppgifterna på enheten bort. iCloud-uppgifter kan raderas manuellt i iPhone-inställningar. Feedback som skickats via e-post raderas inte när Appen avinstalleras; kontakta oss om du vill att den ska raderas.</li>
+    <li><strong>Återkalla synkronisering</strong>: Du kan inaktivera iCloud-synkronisering för Appen i iPhone-inställningar → [Ditt namn] → iCloud.</li>
+</ul>
+
+<h2>7. Barns integritet</h2>
+<p>Appen är inte avsedd för barn under 16 år. Vi samlar inte medvetet in uppgifter från barn under 16 år. Om du upptäcker att ett barn har lämnat uppgifter till oss ber vi dig kontakta oss för radering.</p>
+
+<h2>8. Ändringar i denna integritetspolicy</h2>
+<p>Vi kan uppdatera denna integritetspolicy. Uppdateringar publiceras på denna sida och med ett tydligt meddelande i Appen.</p>
+
+<h2 id="email-feedback">9. Kontakta oss och e-postfeedback</h2>
+<p>Om du har några frågor eller vill få tillgång till, rätta eller radera dina personuppgifter, vänligen kontakta:</p>
+<ul>
+    <li>E-post: <a href="mailto:bitworkboy@gmail.com">bitworkboy@gmail.com</a></li>
+</ul>
+
+<p>Feedbackposten i Appen öppnar endast din systemapp för e-post; den laddar inte automatiskt upp eller lagrar feedback. Först efter att du har skrivit och skickat ett e-postmeddelande tar vi emot e-postadressen, meddelandeinnehållet och de bilagor som du valde att lämna. Vi använder denna information endast för att svara, hantera feedback och felsöka problem, inte för reklam, profilering eller spårning. Du kan när som helst be oss radera den aktuella korrespondensen via adressen ovan.</p>
+
+<p style="margin-top: 40px; color: #999; font-size: 0.85em;">Denna integritetspolicy är utarbetad i enlighet med App Store Review Guidelines och tillämplig dataskyddslagstiftning. Vänligen läs även <a href="./terms-sv.html">Användaravtalet</a>.</p>
+
+</body>
+</html>
