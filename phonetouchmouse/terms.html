@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>PhoneTouchMouse User Agreement</title>
+  <meta name="description" content="PhoneTouchMouse user agreement.">
+  <link rel="stylesheet" href="assets/site.css">
+</head>
+<body data-page="terms">
+  <div class="wrap">
+    <nav class="nav" aria-label="Site">
+      <a class="brand" href="index.html"><span class="brand-icon" aria-hidden="true"></span>PhoneTouchMouse</a>
+      <div class="nav-actions">
+        <a class="nav-link" href="terms.html" data-i18n="terms">User Agreement</a>
+        <a class="nav-link" href="privacy.html" data-i18n="privacy">Privacy Policy</a>
+        <a class="nav-link" href="support.html" data-i18n="support">Support</a>
+        <select class="lang-select" id="lang" aria-label="Language"></select>
+      </div>
+    </nav>
+    <main class="card">
+      <h1 data-i18n="heading">User Agreement</h1>
+      <p data-i18n="body">By using TouchMouse you agree to control only devices you are authorized to use. In Bluetooth mode this device acts as a standard Bluetooth keyboard/mouse, with no software on the computer; Wi-Fi mode requires the TouchMouse Agent on the computer. Do not control devices without permission. We do not collect your key presses or screen content. See “Install the desktop Agent” below for the install command and pairing steps.</p>
+      <h2 id="agent-install" data-i18n="agentTitle">Install the desktop Agent</h2>
+      <p data-i18n="agentIntro">Wi-Fi mode requires TouchMouse Agent on your computer, with the phone and computer on the same Wi-Fi network. Bluetooth direct needs no installation.</p>
+      <pre class="code" dir="ltr"><code>curl -fsSL https://raw.githubusercontent.com/DuRunzhe/touchmouse-agent/main/scripts/install.sh | sh</code></pre>
+      <p data-i18n="agentHint">Copy the command, then paste and run it in Terminal on your computer.</p>
+      <p data-i18n="agentPlatform">macOS and Linux are supported. Windows is not supported yet; use Bluetooth direct instead.</p>
+      <h3 data-i18n="stepsTitle">Pair after installing</h3>
+      <ol>
+        <li data-i18n="agent1">Open Terminal on your computer, paste the command above and run it.</li>
+        <li data-i18n="agent2">Launch TouchMouse (macOS menu bar app or Linux tray) and, on macOS, grant Accessibility when prompted.</li>
+        <li data-i18n="agent3">Once the computer shows a QR code and 6-digit pairing code, tap &quot;Scan for computers&quot; here, pick the computer and enter the code, or use &quot;Scan QR&quot; / &quot;Manual input&quot; to connect.</li>
+      </ol>
+      <p><a href="https://github.com/DuRunzhe/touchmouse-agent" data-i18n="agentRepo">Open GitHub repository</a></p>
+      <p class="notice"><a href="index.html">← PhoneTouchMouse</a></p>
+    </main>
+  </div>
+  <script src="assets/site.js"></script>
+</body>
+</html>
